@@ -1,0 +1,348 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: calendarjanitor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-06-27 00:44+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: backuper.cpp:36
+#, kde-format
+msgid "Backup was successful. %1 incidence was saved."
+msgid_plural "Backup was successful. %1 incidences were saved."
+msgstr[0] "Zaxira nusxalaş muvaffaqiyatli yakunlandi. %1 ta hodisa saqlandi."
+msgstr[1] "Zaxira nusxalaş muvaffaqiyatli yakunlandi. %1 ta hodisa saqlandi."
+
+#: backuper.cpp:56
+#, kde-format
+msgid "File is empty."
+msgstr "Fayl böş."
+
+#: backuper.cpp:61
+#, kde-format
+msgid "A backup is already in progress."
+msgstr "Zaxiralaş allaqaçon davom etmoqda."
+
+#: backuper.cpp:64
+#, kde-format
+msgid "Backing up your calendar data..."
+msgstr "Taqvim maʼlumotlaringiz zaxiralanmoqda..."
+
+#: backuper.cpp:97
+#, kde-format
+msgid "No data to backup."
+msgstr "Zaxiralaş uçun maʼlumot yöq."
+
+#: backuper.cpp:108 calendarjanitor.cpp:173
+#, kde-format
+msgid "Processing collection %1 (id=%2)..."
+msgstr "%1 töplami (id=%2) qayta işlanmoqda..."
+
+#: backuper.cpp:138
+#, kde-format
+msgid "An error occurred"
+msgstr "Xatolik yuz berdi"
+
+#: calendarjanitor.cpp:37
+#, kde-format
+msgid ""
+"Bailing out. Fix your akonadi setup first. These kind of errors should not "
+"happen."
+msgstr ""
+"Çiqilmoqda. Avval akonadi sozlamangizni tuzating. Bunday turdagi xatolar yuz "
+"bermasligi kerak."
+
+#: calendarjanitor.cpp:85
+#, kde-format
+msgid "Error while fetching collections"
+msgstr "Töplamlarni olişda xatolik"
+
+#: calendarjanitor.cpp:99
+#, kde-format
+msgid "There are no collections to process."
+msgstr "Qayta işlaş uçun töplamlar yöq."
+
+#: calendarjanitor.cpp:126
+#, kde-format
+msgid "Error while modifying incidence: %1"
+msgstr "Hodisani özgartirişda xatolik: %1"
+
+#: calendarjanitor.cpp:131
+#, kde-format
+msgid "Fixed item %1"
+msgstr "%1 elementi tuzatildi"
+
+#: calendarjanitor.cpp:147
+#, kde-format
+msgid "Error while deleting incidence: %1"
+msgstr "Hodisani öçirişda xatolik: %1"
+
+#: calendarjanitor.cpp:151
+#, kde-format
+msgid "Deleted item %1"
+msgstr "%1 elementi öçirildi"
+
+#: calendarjanitor.cpp:177
+#, kde-format
+msgid "Collection is read only, disabling fix mode."
+msgstr "Töplam faqat öqiş uçun, tuzatiş rejimi öçirilmoqda."
+
+#: calendarjanitor.cpp:179
+#, kde-format
+msgid "Collection is read only, skipping it."
+msgstr "Töplam faqat öqiş uçun, ötkazib yuborilmoqda."
+
+#: calendarjanitor.cpp:187
+#, kde-format
+msgid "Collection is empty, ignoring it."
+msgstr "Töplam böş, eʼtiborsiz qoldirilmoqda."
+
+#: calendarjanitor.cpp:255
+#, kde-format
+msgid "Checking for incidences with empty summary and description..."
+msgstr "Qisqaça mazmuni va tavsifi böş bölgan hodisalar tekşirilmoqda..."
+
+#: calendarjanitor.cpp:270
+#, kde-format
+msgid "Checking for incidences with empty UID..."
+msgstr "UID si böş bölgan hodisalar tekşirilmoqda..."
+
+#: calendarjanitor.cpp:289
+#, kde-format
+msgid "Checking for events with invalid DTSTART..."
+msgstr "DTSTART i yaroqsiz bölgan tadbirlar tekşirilmoqda..."
+
+#: calendarjanitor.cpp:325
+#, kde-format
+msgid "Checking for recurring to-dos with invalid DTSTART..."
+msgstr "DTSTART i yaroqsiz bölgan takrorlanuvçi vazifalar tekşirilmoqda..."
+
+#: calendarjanitor.cpp:361
+#, kde-format
+msgid "Checking for journals with invalid DTSTART..."
+msgstr "DTSTART i yaroqsiz bölgan jurnallar tekşirilmoqda..."
+
+#: calendarjanitor.cpp:382
+#, kde-format
+msgid "Checking for orphans..."
+msgstr "Yetim yozuvlar tekşirilmoqda..."
+
+#: calendarjanitor.cpp:388
+#, kde-format
+msgid "The following incidences are children of nonexistent parents"
+msgstr ""
+"Quyidagi hodisalar mavjud bölmagan ota elementlarning qaram elementlaridir"
+
+#: calendarjanitor.cpp:397
+#, kde-format
+msgid "In fix mode these children will be unparented."
+msgstr "Tuzatiş rejimida uşbu qaram elementlar ota elementdan ajratiladi."
+
+#: calendarjanitor.cpp:397
+#, kde-format
+msgid "Children were successfully unparented."
+msgstr "Qaram elementlar muvaffaqiyatli ajratildi."
+
+#: calendarjanitor.cpp:402
+#, kde-format
+msgid "Checking for duplicate UIDs..."
+msgstr "Takroriy UID lar tekşirilmoqda..."
+
+#: calendarjanitor.cpp:459
+#, kde-format
+msgid "Gathering statistics..."
+msgstr "Statistika yiğilmoqda..."
+
+#: calendarjanitor.cpp:497
+#, kde-format
+msgid "Events"
+msgstr "Voqealar"
+
+#: calendarjanitor.cpp:498
+#, kde-format
+msgid "Todos"
+msgstr "Vazifalar"
+
+#: calendarjanitor.cpp:499
+#, kde-format
+msgid "Journals"
+msgstr "Jurnallar"
+
+#: calendarjanitor.cpp:500
+#, kde-format
+msgid "Passed events and to-dos (>365 days)"
+msgstr "Ötib ketgan tadbirlar va vazifalar (>365 kun)"
+
+#: calendarjanitor.cpp:501
+#, kde-format
+msgid "Old incidences with alarms"
+msgstr "Budilnikli eski hodisalar"
+
+#: calendarjanitor.cpp:502
+#, kde-format
+msgid "Inline attachments"
+msgstr "Içki biriktirmalar"
+
+#: calendarjanitor.cpp:503
+#, kde-format
+msgid "Items with empty remote id [!!]"
+msgstr "Masofaviy ID si böş elementlar [!!]"
+
+#: calendarjanitor.cpp:506
+#, kde-format
+msgid "Total size of inline attachments (bytes)"
+msgstr "Içki biriktirmalarning umumiy hajmi (baytda)"
+
+#: calendarjanitor.cpp:508
+#, kde-format
+msgid "Total size of inline attachments (KB)"
+msgstr "Içki biriktirmalarning umumiy hajmi (KB da)"
+
+#: calendarjanitor.cpp:520
+#, kde-format
+msgid ""
+"Checking for RECURRING-ID incidences with nonexistent master incidence..."
+msgstr ""
+"Asosiy hodisasi mavjud bölmagan RECURRING-ID hodisalar tekşirilmoqda..."
+
+#: calendarjanitor.cpp:561
+#, kde-format
+msgid "In fix mode the RECURRING-ID property will be unset and UID changed."
+msgstr ""
+"Tuzatiş rejimida RECURRING-ID xususiyati olib taşlanadi va UID özgartiriladi."
+
+#: calendarjanitor.cpp:561
+#, kde-format
+msgid "Recurrence cleared."
+msgstr "Takrorlaniş tozalandi."
+
+#: calendarjanitor.cpp:566
+#, kde-format
+msgid "Deleting alarms older than 365 days..."
+msgstr "365 kundan eski budilniklar öçirilmoqda..."
+
+#: calendarjanitor.cpp:584 calendarjanitor.cpp:598
+#, kde-format
+msgctxt "invalid datetime"
+msgid "invalid"
+msgstr "yaroqsiz"
+
+#: calendarjanitor.cpp:601
+#, kde-format
+msgid "recurrent"
+msgstr "takrorlanuvçi"
+
+#: calendarjanitor.cpp:619
+#, kde-format
+msgid "Found buggy incidence:"
+msgstr "Nosoz hodisa topildi:"
+
+#: calendarjanitor.cpp:620
+#, kde-format
+msgid "id=%1; summary=\"%2\""
+msgstr "id=%1; mazmun=«%2»"
+
+#: main.cpp:40
+#, kde-format
+msgid "Error while parsing %1"
+msgstr "%1 ni tahlil qilişda xatolik"
+
+#: main.cpp:41
+#, kde-format
+msgid "Example usage: %1"
+msgstr "Foydalaniş namunasi: %1"
+
+#: main.cpp:63
+#, kde-format
+msgid "CalendarJanitor"
+msgstr "CalendarJanitor"
+
+#: main.cpp:65
+#, kde-format
+msgctxt "@info:credit"
+msgid "Sérgio Martins"
+msgstr "Sérgio Martins"
+
+#: main.cpp:65
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: main.cpp:66
+#, kde-format
+msgid "A command line interface to report and fix errors in your calendar data"
+msgstr ""
+"Taqvim maʼlumotlaringizdagi xatolar haqida xabar beriş va ularni tuzatiş "
+"uçun buyruq satri interfeysi"
+
+#: main.cpp:71
+#, kde-format
+msgid "Comma-separated list of collection ids to scan"
+msgstr "Tekşiriladigan töplam ID larining vergul bilan ajratilgan röyxati"
+
+#: main.cpp:72
+#, kde-format
+msgid "Fix broken incidences"
+msgstr "Buzilgan hodisalarni tuzatiş"
+
+#: main.cpp:73
+#, kde-format
+msgid "Backup your calendar"
+msgstr "Taqvimingizni zaxiralaş"
+
+#: main.cpp:74
+#, kde-format
+msgid "Delete alarms older than 365 days"
+msgstr "365 kundan eski budilniklarni öçiriş"
+
+#: main.cpp:106
+#, kde-format
+msgid "--fix is incompatible with --backup"
+msgstr "--fix --backup bilan mos kelmaydi"
+
+#: main.cpp:111
+#, kde-format
+msgid "--strip-old-alarms is incompatible with --backup"
+msgstr "--strip-old-alarms --backup bilan mos kelmaydi"
+
+#: main.cpp:116
+#, kde-format
+msgid "--strip-old-alarms is incompatible with --fix"
+msgstr "--strip-old-alarms --fix bilan mos kelmaydi"
+
+#: main.cpp:127
+#, kde-format
+msgid "Running in fix mode."
+msgstr "Tuzatiş rejimida işlamoqda."
+
+#: main.cpp:131
+#, kde-format
+msgid "Please specify a output file."
+msgstr "Iltimos, çiqiş faylini körsating."
+
+#: main.cpp:136
+#, kde-format
+msgid "Running in scan only mode."
+msgstr "Faqat tekşiriş rejimida işlamoqda."
