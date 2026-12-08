@@ -24,7 +24,7 @@ public:
     void backup(const QString &filename, const QList<Akonadi::Collection::Id> &collectionIds);
 
 Q_SIGNALS:
-    void finished(bool success, const QString &errorMessage);
+    void finished(bool, const QString &);
 
 private Q_SLOTS:
     void onCollectionsFetched(KJob *);

@@ -21,7 +21,7 @@ public:
     Akonadi::Collection::List collections() const;
 
 Q_SIGNALS:
-    void loaded(bool success);
+    void loaded(bool);
 
 private Q_SLOTS:
     void onCollectionsLoaded(KJob *);

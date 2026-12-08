@@ -29,7 +29,7 @@ public:
     void start();
 
 Q_SIGNALS:
-    void finished(bool success);
+    void finished(bool);
 
 private Q_SLOTS:
     void onCollectionsFetched(bool success);

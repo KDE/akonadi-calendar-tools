@@ -358,35 +358,35 @@ public:
 
 private:
     //@cond PRIVATE
-    bool m_bIsUID;
-    QString m_UID;
-    bool m_bIsStartDateTime;
     QDateTime m_startDateTime;
-    bool m_bIsEndDateTime;
     QDateTime m_endDateTime;
+    Akonadi::Collection::Id m_collectionId;
+    Akonadi::FetchJobCalendar::Ptr m_calendar;
+    QString m_UID;
+    QString m_calendarFile;
+    QString m_import;
+    QString m_exportFile;
+    QString m_description;
+    QString m_location;
+    QString m_summary;
+    ExportType m_exportType;
+    int m_daysCount;
+    bool m_bIsUID;
+    bool m_bIsStartDateTime;
+    bool m_bIsEndDateTime;
     bool m_bNext;
     bool m_bVerbose;
     bool m_bDryRun;
     bool m_bUseEvents;
     bool m_bUseTodos;
     bool m_bUseJournals;
-    QString m_calendarFile;
-    QString m_import;
-    ExportType m_exportType;
     bool m_bIsExportFile;
-    QString m_exportFile;
     bool m_bAll;
     bool m_bDescription;
-    QString m_description;
     bool m_bLocation;
-    QString m_location;
     bool m_bSummary;
-    QString m_summary;
     bool m_bFloating;
     bool m_bDaysCount;
-    int m_daysCount;
     bool m_bAllowGui;
-    Akonadi::Collection::Id m_collectionId;
-    Akonadi::FetchJobCalendar::Ptr m_calendar;
     //@endcond
 };

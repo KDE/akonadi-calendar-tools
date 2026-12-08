@@ -78,10 +78,10 @@ bool KonsoleKalendar::printCalendarList()
         cout << i18n("There are no calendars available.").toLocal8Bit().data() << '\n';
     } else {
         cout << "--------------------------" << '\n';
-        auto mimeTypeSet = QSet<QString>(mimeTypes.begin(), mimeTypes.end()); // set changes by run method intersect
+        const auto mimeTypeSet = QSet<QString>(mimeTypes.begin(), mimeTypes.end()); // set changes by run method intersect
         for (const Akonadi::Collection &collection : collections) {
             const QStringList contentMimeTypes = collection.contentMimeTypes();
-            auto collectionMimeTypeSet = QSet<QString>(contentMimeTypes.begin(), contentMimeTypes.end());
+            const auto collectionMimeTypeSet = QSet<QString>(contentMimeTypes.begin(), contentMimeTypes.end());
 
             if (mimeTypeSet.intersects(collectionMimeTypeSet)) {
                 QString colId = QString::number(collection.id()).leftJustified(6, QLatin1Char(' '));
