@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-27 00:44+0000\n"
-"PO-Revision-Date: 2026-05-28 15:04+0300\n"
+"PO-Revision-Date: 2026-12-07 17:31+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -107,12 +107,12 @@ msgstr "%1 ögesi silindi"
 #: calendarjanitor.cpp:177
 #, kde-format
 msgid "Collection is read only, disabling fix mode."
-msgstr "Koleksiyon saltokunur, düzeltme kipi kapatılıyor."
+msgstr "Koleksiyon salt okunur, düzeltme kipi kapatılıyor."
 
 #: calendarjanitor.cpp:179
 #, kde-format
 msgid "Collection is read only, skipping it."
-msgstr "Koleksiyon saltokunur, atlanıyor."
+msgstr "Koleksiyon salt okunur, atlanıyor."
 
 #: calendarjanitor.cpp:187
 #, kde-format
