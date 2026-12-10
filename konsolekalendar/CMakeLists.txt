@@ -45,7 +45,6 @@ target_link_libraries(
     konsolekalendar
     Qt::DBus
     KF6::CalendarCore
-    KF6::ConfigGui
     KPim6::CalendarSupport
     KPim6::AkonadiCalendar
     KF6::I18n
