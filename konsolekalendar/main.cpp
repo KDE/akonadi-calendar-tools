@@ -38,13 +38,14 @@
 #include <cstdlib>
 #include <ctime>
 #include <iostream>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace KCalendarCore;
 using namespace std;
 
 //@cond IGNORE
-static const char progName[] = "konsolekalendar";
-static const char progDisplay[] = "KonsoleKalendar";
+static constexpr auto progName = "konsolekalendar"_L1;
+static constexpr auto progDisplay = "KonsoleKalendar"_L1;
 #include "console-version.h"
 static const char progVersion[] = KDEPIM_VERSION;
 
@@ -53,7 +54,7 @@ int main(int argc, char *argv[])
     KLocalizedString::setApplicationDomain(QByteArrayLiteral("konsolekalendar"));
     QApplication const app(argc, argv);
 
-    KAboutData aboutData(QLatin1StringView(progName),
+    KAboutData aboutData(progName,
                          i18n("KonsoleKalendar"),
                          QStringLiteral(KDEPIM_VERSION),
                          i18n("A command line interface to KDE calendars"),
@@ -159,7 +160,7 @@ int main(int argc, char *argv[])
      */
     if (parser.isSet(QStringLiteral("export-list"))) {
         cout << '\n';
-        cout << i18n("%1 supports these export formats:", QString::fromLatin1(progDisplay)).toLocal8Bit().data() << '\n';
+        cout << i18n("%1 supports these export formats:", progDisplay).toLocal8Bit().data() << '\n';
         cout << i18nc("the default export format", "  %1 [Default]", QStringLiteral("Text")).toLocal8Bit().data() << '\n';
         cout << i18nc("short text export", "  %1 (like %2, but more compact)", QStringLiteral("Short"), QStringLiteral("Text")).toLocal8Bit().data() << '\n';
         cout << i18nc("comma-separated values export", "  %1 (Comma-Separated Values)", QStringLiteral("CSV")).toLocal8Bit().data() << '\n';
@@ -545,7 +546,7 @@ int main(int argc, char *argv[])
      * and product ID for incidence PRODID property
      */
     QString const prodId = QStringLiteral("-//K Desktop Environment//NONSGML %1 %2//EN");
-    CalFormat::setApplication(QLatin1StringView(progDisplay), prodId.arg(QLatin1StringView(progDisplay)).arg(QLatin1StringView(progVersion)));
+    CalFormat::setApplication(progDisplay, prodId.arg(progDisplay).arg(QLatin1StringView(progVersion)));
 
     if (importFile) {
         if (konsolekalendar->importCalendar()) {
