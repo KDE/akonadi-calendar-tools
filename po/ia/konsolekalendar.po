@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-21 00:45+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2026-06-26 17:55+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -266,270 +266,270 @@ msgstr ","
 msgid "\""
 msgstr "\""
 
-#: main.cpp:57
+#: main.cpp:58
 #, kde-format
 msgid "KonsoleKalendar"
 msgstr "KonsoleKalendar"
 
-#: main.cpp:59
+#: main.cpp:60
 #, kde-format
 msgid "A command line interface to KDE calendars"
 msgstr "Un interfacie de linea de commando per calendarios de KDE"
 
-#: main.cpp:61
+#: main.cpp:62
 #, kde-format
 msgid "(c) 2002-2009, Tuukka Pasanen and Allen Winter"
 msgstr "(c) 2002-2009, Tuukka Pasanen e Allen Winter"
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgid "Bug fixing"
 msgstr "Fixar faltas (bug)"
 
-#: main.cpp:64
+#: main.cpp:65
 #, kde-format
 msgctxt "@info:credit"
 msgid "Allen Winter"
 msgstr "Allen Winter"
 
-#: main.cpp:64
+#: main.cpp:65
 #, kde-format
 msgid "Maintainer"
 msgstr "Mantenitor"
 
-#: main.cpp:65
+#: main.cpp:66
 #, kde-format
 msgctxt "@info:credit"
 msgid "Tuukka Pasanen"
 msgstr "Tuukka Pasanen"
 
-#: main.cpp:65
+#: main.cpp:66
 #, kde-format
 msgid "Author"
 msgstr "Autor"
 
-#: main.cpp:71
+#: main.cpp:72
 #, kde-format
 msgid "Print helpful runtime messages"
 msgstr "Imprime messages de execution utile"
 
-#: main.cpp:72
+#: main.cpp:73
 #, kde-format
 msgid "Print what would have been done, but do not execute"
 msgstr "Imprime lo que tu ha facite se  que tu non ha executate"
 
-#: main.cpp:73
+#: main.cpp:74
 #, kde-format
 msgid "Allow calendars which might need an interactive user interface"
 msgstr ""
 "Permitte calendarios que poterea necessitar de un interfacie de usator "
 "interactive"
 
-#: main.cpp:74
+#: main.cpp:75
 #, kde-format
 msgid "Operate for Events only (Default)"
 msgstr " Opera solmente per eventos (predefinite)"
 
-#: main.cpp:75
+#: main.cpp:76
 #, kde-format
 msgid "Operate for To-dos only [NOT WORKING YET]"
 msgstr " Opera solmente per cosas de facer [ANCORA NON FUNCTIONANTE]"
 
-#: main.cpp:76
+#: main.cpp:77
 #, kde-format
 msgid "Operate for Journals only [NOT WORKING YET]"
 msgstr " Opera solmente per jornales [ANCORA NON FUNCTIONANTE]"
 
-#: main.cpp:77
+#: main.cpp:78
 #, kde-format
 msgid "Print incidences in specified export format"
 msgstr " Imprime incidentia in un formato de exportation specific"
 
-#: main.cpp:78
+#: main.cpp:79
 #, kde-format
 msgid "Insert an incidence into the calendar"
 msgstr " Inserta un incidentia in le calendario"
 
-#: main.cpp:79
+#: main.cpp:80
 #, kde-format
 msgid "Modify an existing incidence"
 msgstr " Modifica un incidentia existente"
 
-#: main.cpp:80
+#: main.cpp:81
 #, kde-format
 msgid "Remove an existing incidence"
 msgstr " Remove un incidentia existente"
 
-#: main.cpp:81
+#: main.cpp:82
 #, kde-format
 msgid "Create new Akonadi Resource for file"
 msgstr "Crea nove ressource de Akonadi per file"
 
-#: main.cpp:83
+#: main.cpp:84
 #, kde-format
 msgid "Import this calendar to main calendar"
 msgstr " Importa iste calendario in le calendario principal"
 
-#: main.cpp:84
+#: main.cpp:85
 #, kde-format
 msgid "List available calendars"
 msgstr "  Lista calendarios disponibile"
 
-#: main.cpp:85
+#: main.cpp:86
 #, kde-format
 msgid "View all calendar entries, ignoring date/time options"
 msgstr " Vide omne entratas de calendario, ignorante optiones de data/tempore"
 
-#: main.cpp:86
+#: main.cpp:87
 #, kde-format
 msgid "View next activity in calendar"
 msgstr " Vide proxime activitate in calendario"
 
-#: main.cpp:88
+#: main.cpp:89
 #, kde-format
 msgid "From start date show next # days' activities"
 msgstr " Il monstra ab data de initio le activitates de proxime # dies"
 
-#: main.cpp:89
+#: main.cpp:90
 #, kde-format
 msgid "Incidence Unique-string identifier"
 msgstr " Identificator de incidentia de catena unic"
 
-#: main.cpp:90
+#: main.cpp:91
 #, kde-format
 msgid "Start from this day [YYYY-MM-DD]"
 msgstr " Initia ab iste die [AAAA-MM-DD]"
 
-#: main.cpp:91
+#: main.cpp:92
 #, kde-format
 msgid "Start from this time [HH:MM:SS]"
 msgstr " Initia ab iste tempore [HH:MM:SS]"
 
-#: main.cpp:92
+#: main.cpp:93
 #, kde-format
 msgid "End at this day [YYYY-MM-DD]"
 msgstr " Termina in iste die [AAAA-MM-DD]"
 
-#: main.cpp:93
+#: main.cpp:94
 #, kde-format
 msgid "End at this time [HH:MM:SS]"
 msgstr " Termina a iste tempore [HH:MM:SS]"
 
-#: main.cpp:95
+#: main.cpp:96
 #, kde-format
 msgid "Start from this time [secs since epoch]"
 msgstr " Initia ab iste tempore [secundas depost epocha]"
 
-#: main.cpp:97
+#: main.cpp:98
 #, kde-format
 msgid "End at this time [secs since epoch]"
 msgstr "Termina a iste tempore [secundas depost epocha]"
 
-#: main.cpp:99
+#: main.cpp:100
 #, kde-format
 msgid "Add summary to incidence (for add/change modes)"
 msgstr "Adde summario a incidentia (pro adder/modificar modos)"
 
-#: main.cpp:101
+#: main.cpp:102
 #, kde-format
 msgid "Add description to incidence (for add/change modes)"
 msgstr "Adde description a incidentia (pro adder/modificar modos)"
 
-#: main.cpp:104
+#: main.cpp:105
 #, kde-format
 msgid "Add location to incidence (for add/change modes)"
 msgstr " Adde location a incidentia (pro adder/modificar modos)"
 
-#: main.cpp:107
+#: main.cpp:108
 #, kde-format
 msgid "Calendar to use when creating a new incidence"
 msgstr " Calendario de usar quando on crea un nove incidentia"
 
-#: main.cpp:110
+#: main.cpp:111
 #, kde-format
 msgid "Export file type (Default: text)"
 msgstr "Typo de file de exportar (predefinite: texto)"
 
-#: main.cpp:112
+#: main.cpp:113
 #, kde-format
 msgid "Export to file (Default: stdout)"
 msgstr "Exporta a file (predefinite: stdout)"
 
-#: main.cpp:113
+#: main.cpp:114
 #, kde-format
 msgid "Print list of export types supported and exit"
 msgstr " Imprime lista de typos de exportar supportate e exi"
 
-#: main.cpp:162
+#: main.cpp:163
 #, kde-format
 msgid "%1 supports these export formats:"
 msgstr "%1 supporta iste formatos de exportar:"
 
-#: main.cpp:163
+#: main.cpp:164
 #, kde-format
 msgctxt "the default export format"
 msgid "  %1 [Default]"
 msgstr "  %1 [Predefinite]"
 
-#: main.cpp:164
+#: main.cpp:165
 #, kde-format
 msgctxt "short text export"
 msgid "  %1 (like %2, but more compact)"
 msgstr " %1 (como %2, ma plus compacte)"
 
-#: main.cpp:165
+#: main.cpp:166
 #, kde-format
 msgctxt "comma-separated values export"
 msgid "  %1 (Comma-Separated Values)"
 msgstr " %1 (Comma-Separated Values, Valores separate per virgula)"
 
-#: main.cpp:178
+#: main.cpp:179
 #, kde-format
 msgid "Sorry, To-dos are not working yet."
 msgstr "Desolate, Cosas de facer ancora non es functionante."
 
-#: main.cpp:183
+#: main.cpp:184
 #, kde-format
 msgid "Sorry, Journals are not working yet."
 msgstr "Desolate, Jornales non es ancora functionante."
 
-#: main.cpp:205
+#: main.cpp:206
 #, kde-format
 msgid "Invalid Export Type Specified: %1"
 msgstr "Typo de exportation specificate invalide: %1"
 
-#: main.cpp:315
+#: main.cpp:316
 #, kde-format
 msgid "Invalid Start Date Specified: %1"
 msgstr "Invalide data de initio specificate: %1"
 
-#: main.cpp:332
+#: main.cpp:333
 #, kde-format
 msgid "Invalid Start Time Specified: %1"
 msgstr "Invalide tempore de initio specificate: %1"
 
-#: main.cpp:347
+#: main.cpp:348
 #, kde-format
 msgid "Invalid End Date Specified: %1"
 msgstr "Invalide data de fin specificate: %1"
 
-#: main.cpp:360
+#: main.cpp:361
 #, kde-format
 msgid "Invalid Date Count Specified: %1"
 msgstr "Invalide conto de data specificate: %1"
 
-#: main.cpp:380
+#: main.cpp:381
 #, kde-format
 msgid "Invalid End Time Specified: %1"
 msgstr "Invalide tempore de fin specificate: %1"
 
-#: main.cpp:522
+#: main.cpp:523
 #, kde-format
 msgid ""
 "Only 1 operation mode (view, add, change, delete, create) permitted at any "
@@ -538,52 +538,52 @@ msgstr ""
 "Solmente 1 modo de operation (vide,adde,modifica,dele,crea) es permittite "
 "per vice"
 
-#: main.cpp:533
+#: main.cpp:534
 #, kde-format
 msgid "Ending Date/Time occurs before the Starting Date/Time"
 msgstr "Data/Tempore de fin occurre ante Data/tempore de initio"
 
-#: main.cpp:552
+#: main.cpp:553
 #, kde-format
 msgid "Calendar %1 successfully imported"
 msgstr "Calendario %1 importate con successo"
 
-#: main.cpp:555
+#: main.cpp:556
 #, kde-format
 msgid "Unable to import calendar: %1"
 msgstr "Incapace de importar calendario: %1"
 
-#: main.cpp:564
+#: main.cpp:565
 #, kde-format
 msgid "Attempting to insert an event that already exists"
 msgstr "Essayante de insertar un evento que ja existe"
 
-#: main.cpp:572 main.cpp:588
+#: main.cpp:573 main.cpp:589
 #, kde-format
 msgid "Missing event UID: use --uid command line option"
 msgstr "UID de evento mancante: usa --uid option de commando in linea"
 
-#: main.cpp:580
+#: main.cpp:581
 #, kde-format
 msgid "No such event UID: change event failed"
 msgstr "Necun tal UID de evento: il falleva modificar evento"
 
-#: main.cpp:596
+#: main.cpp:597
 #, kde-format
 msgid "No such event UID: delete event failed"
 msgstr "Necun tal UID de evento: il falleva deler evento"
 
-#: main.cpp:603
+#: main.cpp:604
 #, kde-format
 msgid "Cannot open specified export file: %1"
 msgstr "Il non pote aperir file de exportation specificate: %1"
 
-#: main.cpp:610
+#: main.cpp:611
 #, kde-format
 msgid "Cannot create Akonadi resource from file: %1"
 msgstr "Non pote crear ressource de Akonadi ex file: %1"
 
-#: main.cpp:613
+#: main.cpp:614
 #, kde-format
 msgid "Calendar %1 successfully created"
 msgstr "Calendario %1 create con successo"

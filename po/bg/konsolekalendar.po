@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: konsolekalendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-21 00:45+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2026-05-29 15:57+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -270,320 +270,320 @@ msgstr ","
 msgid "\""
 msgstr "\""
 
-#: main.cpp:57
+#: main.cpp:58
 #, kde-format
 msgid "KonsoleKalendar"
 msgstr "KonsoleKalendar"
 
-#: main.cpp:59
+#: main.cpp:60
 #, kde-format
 msgid "A command line interface to KDE calendars"
 msgstr "Команден интерфейс за календари на KDE"
 
-#: main.cpp:61
+#: main.cpp:62
 #, kde-format
 msgid "(c) 2002-2009, Tuukka Pasanen and Allen Winter"
 msgstr "(c) 2002-2009, Tuukka Pasanen и Allen Winter"
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgid "Bug fixing"
 msgstr "Поправка на грешки"
 
-#: main.cpp:64
+#: main.cpp:65
 #, kde-format
 msgctxt "@info:credit"
 msgid "Allen Winter"
 msgstr "Allen Winter"
 
-#: main.cpp:64
+#: main.cpp:65
 #, kde-format
 msgid "Maintainer"
 msgstr "Поддръжка"
 
-#: main.cpp:65
+#: main.cpp:66
 #, kde-format
 msgctxt "@info:credit"
 msgid "Tuukka Pasanen"
 msgstr "Tuukka Pasanen"
 
-#: main.cpp:65
+#: main.cpp:66
 #, kde-format
 msgid "Author"
 msgstr "Автор"
 
-#: main.cpp:71
+#: main.cpp:72
 #, kde-format
 msgid "Print helpful runtime messages"
 msgstr "Печат на съобщения за отчет на действията по време на изпълнение"
 
-#: main.cpp:72
+#: main.cpp:73
 #, kde-format
 msgid "Print what would have been done, but do not execute"
 msgstr "Печат на това, което трябва да се направи, но без изпълнение"
 
-#: main.cpp:73
+#: main.cpp:74
 #, kde-format
 msgid "Allow calendars which might need an interactive user interface"
 msgstr "Позволяване на календари, които може да са интерактивни"
 
-#: main.cpp:74
+#: main.cpp:75
 #, kde-format
 msgid "Operate for Events only (Default)"
 msgstr "Обработка само на  събитията (по подразбиране)"
 
-#: main.cpp:75
+#: main.cpp:76
 #, kde-format
 msgid "Operate for To-dos only [NOT WORKING YET]"
 msgstr "Обработка само на задачите (НЕ РАБОТИ ВСЕ ОЩЕ)"
 
-#: main.cpp:76
+#: main.cpp:77
 #, kde-format
 msgid "Operate for Journals only [NOT WORKING YET]"
 msgstr "Обработка само на дневници (НЕ РАБОТИ ВСЕ ОЩЕ)"
 
-#: main.cpp:77
+#: main.cpp:78
 #, kde-format
 msgid "Print incidences in specified export format"
 msgstr "Показване на събитие в зададен експортен формат"
 
-#: main.cpp:78
+#: main.cpp:79
 #, kde-format
 msgid "Insert an incidence into the calendar"
 msgstr "Вмъкване на събитие в календара"
 
-#: main.cpp:79
+#: main.cpp:80
 #, kde-format
 msgid "Modify an existing incidence"
 msgstr "Промяна на налично събитие"
 
-#: main.cpp:80
+#: main.cpp:81
 #, kde-format
 msgid "Remove an existing incidence"
 msgstr "Премахване на налично събитие"
 
-#: main.cpp:81
+#: main.cpp:82
 #, kde-format
 msgid "Create new Akonadi Resource for file"
 msgstr "Създаване на нов ресурс на Akonadi за файла"
 
-#: main.cpp:83
+#: main.cpp:84
 #, kde-format
 msgid "Import this calendar to main calendar"
 msgstr "Импортиране на календара в главния календар"
 
-#: main.cpp:84
+#: main.cpp:85
 #, kde-format
 msgid "List available calendars"
 msgstr "Списък на наличните календари"
 
-#: main.cpp:85
+#: main.cpp:86
 #, kde-format
 msgid "View all calendar entries, ignoring date/time options"
 msgstr "Показване на всички записи в календара, независимо от дата и час"
 
-#: main.cpp:86
+#: main.cpp:87
 #, kde-format
 msgid "View next activity in calendar"
 msgstr "Показване на следващото събитие в календара"
 
-#: main.cpp:88
+#: main.cpp:89
 #, kde-format
 msgid "From start date show next # days' activities"
 msgstr "Показване на събитията за зададените дни от зададената дата"
 
-#: main.cpp:89
+#: main.cpp:90
 #, kde-format
 msgid "Incidence Unique-string identifier"
 msgstr "Уникален идентификатор на събитие"
 
-#: main.cpp:90
+#: main.cpp:91
 #, kde-format
 msgid "Start from this day [YYYY-MM-DD]"
 msgstr "От дата (ГГГГ-ММ-ДД)"
 
-#: main.cpp:91
+#: main.cpp:92
 #, kde-format
 msgid "Start from this time [HH:MM:SS]"
 msgstr "От час (ЧЧ:ММ:СС)"
 
-#: main.cpp:92
+#: main.cpp:93
 #, kde-format
 msgid "End at this day [YYYY-MM-DD]"
 msgstr "До дата (ГГГГ-ММ-ДД)"
 
-#: main.cpp:93
+#: main.cpp:94
 #, kde-format
 msgid "End at this time [HH:MM:SS]"
 msgstr "До час (ЧЧ:ММ:СС)"
 
-#: main.cpp:95
+#: main.cpp:96
 #, kde-format
 msgid "Start from this time [secs since epoch]"
 msgstr "Започване по това време [Unix време]"
 
-#: main.cpp:97
+#: main.cpp:98
 #, kde-format
 msgid "End at this time [secs since epoch]"
 msgstr "Завършване по това време [Unix време]"
 
-#: main.cpp:99
+#: main.cpp:100
 #, kde-format
 msgid "Add summary to incidence (for add/change modes)"
 msgstr "Добавяне на обобщение към събитие (при добавяне/промяна)"
 
-#: main.cpp:101
+#: main.cpp:102
 #, kde-format
 msgid "Add description to incidence (for add/change modes)"
 msgstr "Добавяне на описание към записа (при добавяне/промяна)"
 
-#: main.cpp:104
+#: main.cpp:105
 #, kde-format
 msgid "Add location to incidence (for add/change modes)"
 msgstr "Добавяне на местоположение към събитие (при добавяне/промяна)"
 
-#: main.cpp:107
+#: main.cpp:108
 #, kde-format
 msgid "Calendar to use when creating a new incidence"
 msgstr "Календар за нови събития"
 
-#: main.cpp:110
+#: main.cpp:111
 #, kde-format
 msgid "Export file type (Default: text)"
 msgstr "Тип файл за експортиране (стандартно: текстов)"
 
-#: main.cpp:112
+#: main.cpp:113
 #, kde-format
 msgid "Export to file (Default: stdout)"
 msgstr "Експортиране във файл (стандартно: стандартен изход)"
 
-#: main.cpp:113
+#: main.cpp:114
 #, kde-format
 msgid "Print list of export types supported and exit"
 msgstr "Печат на поддържаните типове файлове за експортиране и изход"
 
-#: main.cpp:162
+#: main.cpp:163
 #, kde-format
 msgid "%1 supports these export formats:"
 msgstr "%1 поддържа следните формати за експортиране:"
 
-#: main.cpp:163
+#: main.cpp:164
 #, kde-format
 msgctxt "the default export format"
 msgid "  %1 [Default]"
 msgstr "  %1 [по подразбиране]"
 
-#: main.cpp:164
+#: main.cpp:165
 #, kde-format
 msgctxt "short text export"
 msgid "  %1 (like %2, but more compact)"
 msgstr "  %1 (като %2, но по-компактен)"
 
-#: main.cpp:165
+#: main.cpp:166
 #, kde-format
 msgctxt "comma-separated values export"
 msgid "  %1 (Comma-Separated Values)"
 msgstr "  %1 (данни, разделени със запетайка)"
 
-#: main.cpp:178
+#: main.cpp:179
 #, kde-format
 msgid "Sorry, To-dos are not working yet."
 msgstr "Задачите не работят все още."
 
-#: main.cpp:183
+#: main.cpp:184
 #, kde-format
 msgid "Sorry, Journals are not working yet."
 msgstr "Дневника не работи все още."
 
-#: main.cpp:205
+#: main.cpp:206
 #, kde-format
 msgid "Invalid Export Type Specified: %1"
 msgstr "Невалиден формат за експортиране: %1"
 
-#: main.cpp:315
+#: main.cpp:316
 #, kde-format
 msgid "Invalid Start Date Specified: %1"
 msgstr "Невалидна начална дата: %1"
 
-#: main.cpp:332
+#: main.cpp:333
 #, kde-format
 msgid "Invalid Start Time Specified: %1"
 msgstr "Невалиден начален час: %1"
 
-#: main.cpp:347
+#: main.cpp:348
 #, kde-format
 msgid "Invalid End Date Specified: %1"
 msgstr "Невалидна крайна дата: %1"
 
-#: main.cpp:360
+#: main.cpp:361
 #, kde-format
 msgid "Invalid Date Count Specified: %1"
 msgstr "Невалиден интервал от време: %1"
 
-#: main.cpp:380
+#: main.cpp:381
 #, kde-format
 msgid "Invalid End Time Specified: %1"
 msgstr "Невалиден краен час: %1"
 
-#: main.cpp:522
+#: main.cpp:523
 #, kde-format
 msgid ""
 "Only 1 operation mode (view, add, change, delete, create) permitted at any "
 "one time"
 msgstr "Не може да изпълнявате две или повече операции заедно"
 
-#: main.cpp:533
+#: main.cpp:534
 #, kde-format
 msgid "Ending Date/Time occurs before the Starting Date/Time"
 msgstr "Крайната дата (или час) са преди началната дата (или час)"
 
-#: main.cpp:552
+#: main.cpp:553
 #, kde-format
 msgid "Calendar %1 successfully imported"
 msgstr "Календарът %1 е импортиран успешно"
 
-#: main.cpp:555
+#: main.cpp:556
 #, kde-format
 msgid "Unable to import calendar: %1"
 msgstr "Грешка при импортиране на календар: %1"
 
-#: main.cpp:564
+#: main.cpp:565
 #, kde-format
 msgid "Attempting to insert an event that already exists"
 msgstr "Опит за добавяне на вече съществуващо събитие"
 
-#: main.cpp:572 main.cpp:588
+#: main.cpp:573 main.cpp:589
 #, kde-format
 msgid "Missing event UID: use --uid command line option"
 msgstr "Липсващ UID на събитие: използвайте параметъра --uid"
 
-#: main.cpp:580
+#: main.cpp:581
 #, kde-format
 msgid "No such event UID: change event failed"
 msgstr "Липсващ UID на събитие: промяната е  неуспешна"
 
-#: main.cpp:596
+#: main.cpp:597
 #, kde-format
 msgid "No such event UID: delete event failed"
 msgstr "Липсващ UID на събитие: изтриването е неуспешно"
 
-#: main.cpp:603
+#: main.cpp:604
 #, kde-format
 msgid "Cannot open specified export file: %1"
 msgstr "Не може да бъде отворен файлът за експортиране: %1"
 
-#: main.cpp:610
+#: main.cpp:611
 #, kde-format
 msgid "Cannot create Akonadi resource from file: %1"
 msgstr "Не може да се създаде Akonadi ресурс от файл: %1"
 
-#: main.cpp:613
+#: main.cpp:614
 #, kde-format
 msgid "Calendar %1 successfully created"
 msgstr "Календарът %1 е създаден успешно"

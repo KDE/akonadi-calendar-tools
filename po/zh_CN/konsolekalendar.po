@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-21 00:45+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -267,320 +267,320 @@ msgstr ","
 msgid "\""
 msgstr "\""
 
-#: main.cpp:57
+#: main.cpp:58
 #, kde-format
 msgid "KonsoleKalendar"
 msgstr "KonsoleKalendar"
 
-#: main.cpp:59
+#: main.cpp:60
 #, kde-format
 msgid "A command line interface to KDE calendars"
 msgstr "KDE 日历的命令行接口"
 
-#: main.cpp:61
+#: main.cpp:62
 #, kde-format
 msgid "(c) 2002-2009, Tuukka Pasanen and Allen Winter"
 msgstr "(c) 2002-2009, Tuukka Pasanen and Allen Winter"
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgid "Bug fixing"
 msgstr "Bug 修正"
 
-#: main.cpp:64
+#: main.cpp:65
 #, kde-format
 msgctxt "@info:credit"
 msgid "Allen Winter"
 msgstr "Allen Winter"
 
-#: main.cpp:64
+#: main.cpp:65
 #, kde-format
 msgid "Maintainer"
 msgstr "维护者"
 
-#: main.cpp:65
+#: main.cpp:66
 #, kde-format
 msgctxt "@info:credit"
 msgid "Tuukka Pasanen"
 msgstr "Tuukka Pasanen"
 
-#: main.cpp:65
+#: main.cpp:66
 #, kde-format
 msgid "Author"
 msgstr "作者"
 
-#: main.cpp:71
+#: main.cpp:72
 #, kde-format
 msgid "Print helpful runtime messages"
 msgstr "打印有帮助的运行时刻信息"
 
-#: main.cpp:72
+#: main.cpp:73
 #, kde-format
 msgid "Print what would have been done, but do not execute"
 msgstr "打印将完成的操作，但不实际执行"
 
-#: main.cpp:73
+#: main.cpp:74
 #, kde-format
 msgid "Allow calendars which might need an interactive user interface"
 msgstr "允许可能需要用户交互界面的日历"
 
-#: main.cpp:74
+#: main.cpp:75
 #, kde-format
 msgid "Operate for Events only (Default)"
 msgstr "只操作事件(默认)"
 
-#: main.cpp:75
+#: main.cpp:76
 #, kde-format
 msgid "Operate for To-dos only [NOT WORKING YET]"
 msgstr "只操作待办[尚未实现]"
 
-#: main.cpp:76
+#: main.cpp:77
 #, kde-format
 msgid "Operate for Journals only [NOT WORKING YET]"
 msgstr "只操作日记[尚未实现]"
 
-#: main.cpp:77
+#: main.cpp:78
 #, kde-format
 msgid "Print incidences in specified export format"
 msgstr "以指定的导出格式打印日历事件"
 
-#: main.cpp:78
+#: main.cpp:79
 #, kde-format
 msgid "Insert an incidence into the calendar"
 msgstr "在日历中插入事件"
 
-#: main.cpp:79
+#: main.cpp:80
 #, kde-format
 msgid "Modify an existing incidence"
 msgstr "修改已有的日历事件"
 
-#: main.cpp:80
+#: main.cpp:81
 #, kde-format
 msgid "Remove an existing incidence"
 msgstr "删除已有的日历事件"
 
-#: main.cpp:81
+#: main.cpp:82
 #, kde-format
 msgid "Create new Akonadi Resource for file"
 msgstr "从文件创建新的 Akonadi 资源"
 
-#: main.cpp:83
+#: main.cpp:84
 #, kde-format
 msgid "Import this calendar to main calendar"
 msgstr "将此日历导入到主日历中"
 
-#: main.cpp:84
+#: main.cpp:85
 #, kde-format
 msgid "List available calendars"
 msgstr "列出可用日历"
 
-#: main.cpp:85
+#: main.cpp:86
 #, kde-format
 msgid "View all calendar entries, ignoring date/time options"
 msgstr "查看全部日历项，忽略日期/时间选项"
 
-#: main.cpp:86
+#: main.cpp:87
 #, kde-format
 msgid "View next activity in calendar"
 msgstr "查看日历中的下个活动"
 
-#: main.cpp:88
+#: main.cpp:89
 #, kde-format
 msgid "From start date show next # days' activities"
 msgstr "从起始日期起显示下几天的活动"
 
-#: main.cpp:89
+#: main.cpp:90
 #, kde-format
 msgid "Incidence Unique-string identifier"
 msgstr "事件唯一的字符串标识符"
 
-#: main.cpp:90
+#: main.cpp:91
 #, kde-format
 msgid "Start from this day [YYYY-MM-DD]"
 msgstr "从该天起[YYYY-MM-DD]"
 
-#: main.cpp:91
+#: main.cpp:92
 #, kde-format
 msgid "Start from this time [HH:MM:SS]"
 msgstr "从此时起[HH:MM:SS]"
 
-#: main.cpp:92
+#: main.cpp:93
 #, kde-format
 msgid "End at this day [YYYY-MM-DD]"
 msgstr "到该天[YYYY-MM-DD]"
 
-#: main.cpp:93
+#: main.cpp:94
 #, kde-format
 msgid "End at this time [HH:MM:SS]"
 msgstr "到此时[HH:MM:SS]"
 
-#: main.cpp:95
+#: main.cpp:96
 #, kde-format
 msgid "Start from this time [secs since epoch]"
 msgstr "从此时起[从新纪元起的秒数]"
 
-#: main.cpp:97
+#: main.cpp:98
 #, kde-format
 msgid "End at this time [secs since epoch]"
 msgstr "到此时止[从新纪元的秒数]"
 
-#: main.cpp:99
+#: main.cpp:100
 #, kde-format
 msgid "Add summary to incidence (for add/change modes)"
 msgstr "在事件中添加摘要(对于添加/更改模式)"
 
-#: main.cpp:101
+#: main.cpp:102
 #, kde-format
 msgid "Add description to incidence (for add/change modes)"
 msgstr "在事件中添加描述(对于添加/更改模式)"
 
-#: main.cpp:104
+#: main.cpp:105
 #, kde-format
 msgid "Add location to incidence (for add/change modes)"
 msgstr "在事件中添加位置(对于添加/更改模式)"
 
-#: main.cpp:107
+#: main.cpp:108
 #, kde-format
 msgid "Calendar to use when creating a new incidence"
 msgstr "创建新事件时所使用的日历"
 
-#: main.cpp:110
+#: main.cpp:111
 #, kde-format
 msgid "Export file type (Default: text)"
 msgstr "导出文件类型(默认：文本)"
 
-#: main.cpp:112
+#: main.cpp:113
 #, kde-format
 msgid "Export to file (Default: stdout)"
 msgstr "导出到文件(默认：stdout)"
 
-#: main.cpp:113
+#: main.cpp:114
 #, kde-format
 msgid "Print list of export types supported and exit"
 msgstr "打印所支持的导出类型列表并退出"
 
-#: main.cpp:162
+#: main.cpp:163
 #, kde-format
 msgid "%1 supports these export formats:"
 msgstr "%1 支持下列导出格式："
 
-#: main.cpp:163
+#: main.cpp:164
 #, kde-format
 msgctxt "the default export format"
 msgid "  %1 [Default]"
 msgstr "  %1 [默认]"
 
-#: main.cpp:164
+#: main.cpp:165
 #, kde-format
 msgctxt "short text export"
 msgid "  %1 (like %2, but more compact)"
 msgstr "  %1 (和 %2 类似，但更紧凑)"
 
-#: main.cpp:165
+#: main.cpp:166
 #, kde-format
 msgctxt "comma-separated values export"
 msgid "  %1 (Comma-Separated Values)"
 msgstr "  %1 (逗号分隔的值)"
 
-#: main.cpp:178
+#: main.cpp:179
 #, kde-format
 msgid "Sorry, To-dos are not working yet."
 msgstr "抱歉，待办仍未实现。"
 
-#: main.cpp:183
+#: main.cpp:184
 #, kde-format
 msgid "Sorry, Journals are not working yet."
 msgstr "抱歉，日记仍未实现。"
 
-#: main.cpp:205
+#: main.cpp:206
 #, kde-format
 msgid "Invalid Export Type Specified: %1"
 msgstr "所指定的导出类型无效：%1"
 
-#: main.cpp:315
+#: main.cpp:316
 #, kde-format
 msgid "Invalid Start Date Specified: %1"
 msgstr "所指定的起始日期无效：%1"
 
-#: main.cpp:332
+#: main.cpp:333
 #, kde-format
 msgid "Invalid Start Time Specified: %1"
 msgstr "所指定的起始时间无效：%1"
 
-#: main.cpp:347
+#: main.cpp:348
 #, kde-format
 msgid "Invalid End Date Specified: %1"
 msgstr "所指定的结束日期无效：%1"
 
-#: main.cpp:360
+#: main.cpp:361
 #, kde-format
 msgid "Invalid Date Count Specified: %1"
 msgstr "所指定的结束日期无效：%1"
 
-#: main.cpp:380
+#: main.cpp:381
 #, kde-format
 msgid "Invalid End Time Specified: %1"
 msgstr "所指定的结束时间无效：%1"
 
-#: main.cpp:522
+#: main.cpp:523
 #, kde-format
 msgid ""
 "Only 1 operation mode (view, add, change, delete, create) permitted at any "
 "one time"
 msgstr "一次只能执行一种操作模式(查看、添加、更改、删除、创建)"
 
-#: main.cpp:533
+#: main.cpp:534
 #, kde-format
 msgid "Ending Date/Time occurs before the Starting Date/Time"
 msgstr "结束日期/时间比起始日期/时间还早"
 
-#: main.cpp:552
+#: main.cpp:553
 #, kde-format
 msgid "Calendar %1 successfully imported"
 msgstr "成功导入了日历 %1"
 
-#: main.cpp:555
+#: main.cpp:556
 #, kde-format
 msgid "Unable to import calendar: %1"
 msgstr "无法导入日历：%1"
 
-#: main.cpp:564
+#: main.cpp:565
 #, kde-format
 msgid "Attempting to insert an event that already exists"
 msgstr "试图插入已经存在的事件"
 
-#: main.cpp:572 main.cpp:588
+#: main.cpp:573 main.cpp:589
 #, kde-format
 msgid "Missing event UID: use --uid command line option"
 msgstr "缺少事件 UID：使用 --uid 命令行选项"
 
-#: main.cpp:580
+#: main.cpp:581
 #, kde-format
 msgid "No such event UID: change event failed"
 msgstr "无此事件 UID：更改事件失败"
 
-#: main.cpp:596
+#: main.cpp:597
 #, kde-format
 msgid "No such event UID: delete event failed"
 msgstr "无此事件 UID：删除事件失败"
 
-#: main.cpp:603
+#: main.cpp:604
 #, kde-format
 msgid "Cannot open specified export file: %1"
 msgstr "无法打开指定的导出文件：%1"
 
-#: main.cpp:610
+#: main.cpp:611
 #, kde-format
 msgid "Cannot create Akonadi resource from file: %1"
 msgstr "无法从文件创建 Akonadi 资源： %1"
 
-#: main.cpp:613
+#: main.cpp:614
 #, kde-format
 msgid "Calendar %1 successfully created"
 msgstr "日历 %1 成功创建"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: konsolekalendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-21 00:45+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2007-04-21 12:05+0200\n"
 "Last-Translator: Rinse de Vries <rinsedevries@kde.nl>\n"
 "Language-Team: Frysk <kde-i18n-fry@kde.org>\n"
@@ -278,298 +278,298 @@ msgstr ","
 msgid "\""
 msgstr "\""
 
-#: main.cpp:57
+#: main.cpp:58
 #, kde-format
 msgid "KonsoleKalendar"
 msgstr ""
 
-#: main.cpp:59
+#: main.cpp:60
 #, kde-format
 msgid "A command line interface to KDE calendars"
 msgstr ""
 
-#: main.cpp:61
+#: main.cpp:62
 #, kde-format
 msgid "(c) 2002-2009, Tuukka Pasanen and Allen Winter"
 msgstr ""
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr ""
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgid "Bug fixing"
 msgstr ""
 
-#: main.cpp:64
+#: main.cpp:65
 #, kde-format
 msgctxt "@info:credit"
 msgid "Allen Winter"
 msgstr ""
 
-#: main.cpp:64
+#: main.cpp:65
 #, kde-format
 msgid "Maintainer"
 msgstr ""
 
-#: main.cpp:65
+#: main.cpp:66
 #, kde-format
 msgctxt "@info:credit"
 msgid "Tuukka Pasanen"
 msgstr ""
 
-#: main.cpp:65
+#: main.cpp:66
 #, kde-format
 msgid "Author"
 msgstr "Skriuwer"
 
 # Print yn NL oersetten as Geeft... Dit soe dochs Print wêze moatte???
-#: main.cpp:71
+#: main.cpp:72
 #, kde-format
 msgid "Print helpful runtime messages"
 msgstr "Jout handige berjochten by it útfieren"
 
 # Print=jout?
-#: main.cpp:72
+#: main.cpp:73
 #, kde-format
 msgid "Print what would have been done, but do not execute"
 msgstr "Jout wat wy dien hawwe soenen sûnder it echt út te fieren"
 
-#: main.cpp:73
+#: main.cpp:74
 #, kde-format
 msgid "Allow calendars which might need an interactive user interface"
 msgstr ""
 
-#: main.cpp:74
+#: main.cpp:75
 #, fuzzy, kde-format
 #| msgid "  Operate for Events only (Default)"
 msgid "Operate for Events only (Default)"
 msgstr "  Allinnich op foarfallen útfiere (standert)"
 
-#: main.cpp:75
+#: main.cpp:76
 #, fuzzy, kde-format
 #| msgid "  Operate for To-dos only [NOT WORKING YET]"
 msgid "Operate for To-dos only [NOT WORKING YET]"
 msgstr "  Allinnich op taken útfiere [WURKET NOCH NET]"
 
-#: main.cpp:76
+#: main.cpp:77
 #, fuzzy, kde-format
 #| msgid "  Operate for Journals only [NOT WORKING YET]"
 msgid "Operate for Journals only [NOT WORKING YET]"
 msgstr "  Allinnich op sjoernaals útfiere [WURKET NOCH NET]"
 
-#: main.cpp:77
+#: main.cpp:78
 #, fuzzy, kde-format
 #| msgid "  Print incidences in specified export format"
 msgid "Print incidences in specified export format"
 msgstr "  Items útfiere yn opjûne eksportformaat"
 
-#: main.cpp:78
+#: main.cpp:79
 #, fuzzy, kde-format
 #| msgid "  Insert an incidence into the calendar"
 msgid "Insert an incidence into the calendar"
 msgstr "  Item taheakje oan de aginda"
 
-#: main.cpp:79
+#: main.cpp:80
 #, fuzzy, kde-format
 #| msgid "  Modify an existing incidence"
 msgid "Modify an existing incidence"
 msgstr "  Besteand item wizigje"
 
-#: main.cpp:80
+#: main.cpp:81
 #, fuzzy, kde-format
 #| msgid "  Remove an existing incidence"
 msgid "Remove an existing incidence"
 msgstr "  Besteand item wiskje"
 
-#: main.cpp:81
+#: main.cpp:82
 #, kde-format
 msgid "Create new Akonadi Resource for file"
 msgstr ""
 
-#: main.cpp:83
+#: main.cpp:84
 #, fuzzy, kde-format
 #| msgid "  Import this calendar to main calendar"
 msgid "Import this calendar to main calendar"
 msgstr "  Dizze aginda ymportearje yn de haadaginda"
 
-#: main.cpp:84
+#: main.cpp:85
 #, kde-format
 msgid "List available calendars"
 msgstr ""
 
-#: main.cpp:85
+#: main.cpp:86
 #, fuzzy, kde-format
 #| msgid "  View all calendar entries"
 msgid "View all calendar entries, ignoring date/time options"
 msgstr "  Alle aginda-items toane"
 
-#: main.cpp:86
+#: main.cpp:87
 #, fuzzy, kde-format
 #| msgid "  View next activity in calendar"
 msgid "View next activity in calendar"
 msgstr "Folgjende aktiviteit yn de aginda toane"
 
-#: main.cpp:88
+#: main.cpp:89
 #, fuzzy, kde-format
 #| msgid "  From start date show next # days' activities"
 msgid "From start date show next # days' activities"
 msgstr "  Fan hjoed ôf de aktiviteiten fan de folgjende # dagen toane"
 
 # Frysk alternatyf foar eenduidige=?
-#: main.cpp:89
+#: main.cpp:90
 #, fuzzy, kde-format
 #| msgid "  Incidence Unique-string identifier"
 msgid "Incidence Unique-string identifier"
 msgstr "  Unyke identifisearder foar it item"
 
-#: main.cpp:90
+#: main.cpp:91
 #, fuzzy, kde-format
 #| msgid "  Start from this day [YYYY-MM-DD]"
 msgid "Start from this day [YYYY-MM-DD]"
 msgstr "  Starte op dizze dag [JJJJ-MM-DD]"
 
-#: main.cpp:91
+#: main.cpp:92
 #, fuzzy, kde-format
 #| msgid "  Start from this time [HH:MM:SS]"
 msgid "Start from this time [HH:MM:SS]"
 msgstr "  Starte om dizze tiid [HH:MM:SS]"
 
-#: main.cpp:92
+#: main.cpp:93
 #, fuzzy, kde-format
 #| msgid "  End at this day [YYYY-MM-DD]"
 msgid "End at this day [YYYY-MM-DD]"
 msgstr "  Stopje op dizze dei [JJ:MM:DD]"
 
-#: main.cpp:93
+#: main.cpp:94
 #, fuzzy, kde-format
 #| msgid "  End at this time [HH:MM:SS]"
 msgid "End at this time [HH:MM:SS]"
 msgstr "  Stopje om dizze tiid [HH:MM:SS]"
 
-#: main.cpp:95
+#: main.cpp:96
 #, fuzzy, kde-format
 #| msgid " Start from this time [secs since epoch]"
 msgid "Start from this time [secs since epoch]"
 msgstr ""
 " Starte fan dit momint ôf [sekonden sûnt \"Epoch\"(1.1.1970, 0:00 oere)]"
 
-#: main.cpp:97
+#: main.cpp:98
 #, fuzzy, kde-format
 #| msgid "  End at this time [secs since epoch]"
 msgid "End at this time [secs since epoch]"
 msgstr "  Stopje op dit momint [sekonden sûnt \"Epoch\"(1.1.1970, 0:00 oere)]"
 
-#: main.cpp:99
+#: main.cpp:100
 #, fuzzy, kde-format
 #| msgid "  Add summary to incidence (for add/change modes)"
 msgid "Add summary to incidence (for add/change modes)"
 msgstr "  Gearfetting taheakje oan item (voor taheakjen-/wizigjenmodi)"
 
-#: main.cpp:101
+#: main.cpp:102
 #, kde-format
 msgid "Add description to incidence (for add/change modes)"
 msgstr "Beskriuwing taheakje oan item (foar tafoegjen-/wizigjenmodi)"
 
-#: main.cpp:104
+#: main.cpp:105
 #, fuzzy, kde-format
 #| msgid "  Add location to incidence (for add/change modes)"
 msgid "Add location to incidence (for add/change modes)"
 msgstr ""
 "  Ynformaasje oer lokaasje taheakje oan item (foar tafoegjen-/wizigjenmodi)"
 
-#: main.cpp:107
+#: main.cpp:108
 #, kde-format
 msgid "Calendar to use when creating a new incidence"
 msgstr ""
 
-#: main.cpp:110
+#: main.cpp:111
 #, kde-format
 msgid "Export file type (Default: text)"
 msgstr "Triemtype foar eksport (standert: tekst)"
 
-#: main.cpp:112
+#: main.cpp:113
 #, kde-format
 msgid "Export to file (Default: stdout)"
 msgstr "Eksportearje nei triem (Standert: stdout)"
 
 # print=jout?
-#: main.cpp:113
+#: main.cpp:114
 #, fuzzy, kde-format
 #| msgid "  Print list of export types supported and exit"
 msgid "Print list of export types supported and exit"
 msgstr " Jout de list mei stypjende eksporttypes"
 
-#: main.cpp:162
+#: main.cpp:163
 #, kde-format
 msgid "%1 supports these export formats:"
 msgstr "%1 stipet de folgjende eksportformaten:"
 
-#: main.cpp:163
+#: main.cpp:164
 #, fuzzy, kde-format
 #| msgid "  %1 [Default]"
 msgctxt "the default export format"
 msgid "  %1 [Default]"
 msgstr "  %1 [Standert]"
 
-#: main.cpp:164
+#: main.cpp:165
 #, fuzzy, kde-format
 #| msgid "  %1 (like %2, but more compact)"
 msgctxt "short text export"
 msgid "  %1 (like %2, but more compact)"
 msgstr "  %1 (lykas %2, mar dan kompakter)"
 
-#: main.cpp:165
+#: main.cpp:166
 #, fuzzy, kde-format
 #| msgid "  %1 (Comma-Separated Values)"
 msgctxt "comma-separated values export"
 msgid "  %1 (Comma-Separated Values)"
 msgstr "  %1 (Komma-skieden wearden)"
 
-#: main.cpp:178
+#: main.cpp:179
 #, kde-format
 msgid "Sorry, To-dos are not working yet."
 msgstr "Spitigernôch wurkje taken noch net."
 
-#: main.cpp:183
+#: main.cpp:184
 #, kde-format
 msgid "Sorry, Journals are not working yet."
 msgstr "Spitigernôch wurkje sjoernaals noch net."
 
-#: main.cpp:205
+#: main.cpp:206
 #, kde-format
 msgid "Invalid Export Type Specified: %1"
 msgstr "Unjildich eksporttype opjûn: %1"
 
-#: main.cpp:315
+#: main.cpp:316
 #, kde-format
 msgid "Invalid Start Date Specified: %1"
 msgstr "Unjildige startdatum opjûn: %1"
 
-#: main.cpp:332
+#: main.cpp:333
 #, kde-format
 msgid "Invalid Start Time Specified: %1"
 msgstr "Unjildige starttiid opjûn: %1"
 
-#: main.cpp:347
+#: main.cpp:348
 #, kde-format
 msgid "Invalid End Date Specified: %1"
 msgstr "Unjildige eindatum opjûn: %1"
 
-#: main.cpp:360
+#: main.cpp:361
 #, kde-format
 msgid "Invalid Date Count Specified: %1"
 msgstr "Unjildich oantal opjûn: %1"
 
-#: main.cpp:380
+#: main.cpp:381
 #, kde-format
 msgid "Invalid End Time Specified: %1"
 msgstr "Unjildige eintid opjûn: %1"
 
-#: main.cpp:522
+#: main.cpp:523
 #, kde-format
 msgid ""
 "Only 1 operation mode (view, add, change, delete, create) permitted at any "
@@ -578,52 +578,52 @@ msgstr ""
 "Mar 1 modus (werjaan, taheakje, wizigje, wiskje, oanmeitsje) per oanrop is "
 "tastien"
 
-#: main.cpp:533
+#: main.cpp:534
 #, kde-format
 msgid "Ending Date/Time occurs before the Starting Date/Time"
 msgstr "Eindatum/-tiid falt fóar de startdatum/-tiid"
 
-#: main.cpp:552
+#: main.cpp:553
 #, kde-format
 msgid "Calendar %1 successfully imported"
 msgstr "Aginda %1 mei súkses ymportearre"
 
-#: main.cpp:555
+#: main.cpp:556
 #, kde-format
 msgid "Unable to import calendar: %1"
 msgstr "Aginda kin net ymportearre wurde: %1"
 
-#: main.cpp:564
+#: main.cpp:565
 #, kde-format
 msgid "Attempting to insert an event that already exists"
 msgstr "Jo besykje in foarfal yn te foegjen dat al bestiet"
 
-#: main.cpp:572 main.cpp:588
+#: main.cpp:573 main.cpp:589
 #, kde-format
 msgid "Missing event UID: use --uid command line option"
 msgstr "Gjin foarfal-ID opjûn: brûk de opsje --uid n de kommandoregel"
 
-#: main.cpp:580
+#: main.cpp:581
 #, kde-format
 msgid "No such event UID: change event failed"
 msgstr "Gjin foarfal mei dit ID: wizigjen fan evenemint mislearre"
 
-#: main.cpp:596
+#: main.cpp:597
 #, kde-format
 msgid "No such event UID: delete event failed"
 msgstr "Gjin foarfal mei dit ID: wiskjen fan foarfal mislearre"
 
-#: main.cpp:603
+#: main.cpp:604
 #, kde-format
 msgid "Cannot open specified export file: %1"
 msgstr "De opjûne eksporttriem kin net iepene wurde: %1"
 
-#: main.cpp:610
+#: main.cpp:611
 #, kde-format
 msgid "Cannot create Akonadi resource from file: %1"
 msgstr ""
 
-#: main.cpp:613
+#: main.cpp:614
 #, kde-format
 msgid "Calendar %1 successfully created"
 msgstr "Aginda %1 mei súkses oanmakke"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: konsolekalendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-21 00:45+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2012-01-13 10:29+0330\n"
 "Last-Translator: Mohammad Reza Mirdamadi <mohi@ubuntu.ir>\n"
 "Language-Team: Farsi (Persian) <>\n"
@@ -276,345 +276,345 @@ msgstr "،"
 msgid "\""
 msgstr "\""
 
-#: main.cpp:57
+#: main.cpp:58
 #, kde-format
 msgid "KonsoleKalendar"
 msgstr ""
 
-#: main.cpp:59
+#: main.cpp:60
 #, kde-format
 msgid "A command line interface to KDE calendars"
 msgstr ""
 
-#: main.cpp:61
+#: main.cpp:62
 #, kde-format
 msgid "(c) 2002-2009, Tuukka Pasanen and Allen Winter"
 msgstr "(c) 2002-2009, Tuukka Pasanen and Allen Winter"
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr ""
 
-#: main.cpp:63
+#: main.cpp:64
 #, kde-format
 msgid "Bug fixing"
 msgstr ""
 
-#: main.cpp:64
+#: main.cpp:65
 #, fuzzy, kde-format
 #| msgid "Allen Winter"
 msgctxt "@info:credit"
 msgid "Allen Winter"
 msgstr "Allen Winter"
 
-#: main.cpp:64
+#: main.cpp:65
 #, kde-format
 msgid "Maintainer"
 msgstr "نگه‌دارنده"
 
-#: main.cpp:65
+#: main.cpp:66
 #, fuzzy, kde-format
 #| msgid "Tuukka Pasanen"
 msgctxt "@info:credit"
 msgid "Tuukka Pasanen"
 msgstr "Tuukka Pasanen"
 
-#: main.cpp:65
+#: main.cpp:66
 #, kde-format
 msgid "Author"
 msgstr "نویسنده"
 
-#: main.cpp:71
+#: main.cpp:72
 #, kde-format
 msgid "Print helpful runtime messages"
 msgstr "چاپ پیامهای زمان اجرای مفید"
 
-#: main.cpp:72
+#: main.cpp:73
 #, kde-format
 msgid "Print what would have been done, but do not execute"
 msgstr "هر چه انجام شده را چاپ کنید، اما اجرا نکنید"
 
-#: main.cpp:73
+#: main.cpp:74
 #, kde-format
 msgid "Allow calendars which might need an interactive user interface"
 msgstr ""
 
-#: main.cpp:74
+#: main.cpp:75
 #, fuzzy, kde-format
 #| msgid "  Operate for Events only (Default)"
 msgid "Operate for Events only (Default)"
 msgstr "  عمل فقط برای رویدادها )پیش‌فرض("
 
-#: main.cpp:75
+#: main.cpp:76
 #, fuzzy, kde-format
 #| msgid "  Operate for To-dos only [NOT WORKING YET]"
 msgid "Operate for To-dos only [NOT WORKING YET]"
 msgstr " عمل فقط برای کار انجامی ]هنوز کار نمی‌کند["
 
-#: main.cpp:76
+#: main.cpp:77
 #, fuzzy, kde-format
 #| msgid "  Operate for Journals only [NOT WORKING YET]"
 msgid "Operate for Journals only [NOT WORKING YET]"
 msgstr " عمل فقط برای روزنامه‌ها ]هنوز کار نمی‌کند["
 
-#: main.cpp:77
+#: main.cpp:78
 #, fuzzy, kde-format
 #| msgid "  Print incidences in specified export format"
 msgid "Print incidences in specified export format"
 msgstr "  چاپ رویدادهای تصادفی در قالب صادرات مشخص"
 
-#: main.cpp:78
+#: main.cpp:79
 #, fuzzy, kde-format
 #| msgid "  Insert an incidence into the calendar"
 msgid "Insert an incidence into the calendar"
 msgstr "  درج تصادفی در تقویم"
 
-#: main.cpp:79
+#: main.cpp:80
 #, fuzzy, kde-format
 #| msgid "  Modify an existing incidence"
 msgid "Modify an existing incidence"
 msgstr " تغییر تصادف موجود"
 
-#: main.cpp:80
+#: main.cpp:81
 #, fuzzy, kde-format
 #| msgid "  Remove an existing incidence"
 msgid "Remove an existing incidence"
 msgstr "  حذف تصادف موجود"
 
-#: main.cpp:81
+#: main.cpp:82
 #, kde-format
 msgid "Create new Akonadi Resource for file"
 msgstr ""
 
-#: main.cpp:83
+#: main.cpp:84
 #, fuzzy, kde-format
 #| msgid "  Import this calendar to main calendar"
 msgid "Import this calendar to main calendar"
 msgstr "  واردات این تقویم به تقویم اصلی"
 
-#: main.cpp:84
+#: main.cpp:85
 #, kde-format
 msgid "List available calendars"
 msgstr ""
 
-#: main.cpp:85
+#: main.cpp:86
 #, fuzzy, kde-format
 #| msgid "  View all calendar entries, ignoring date/time options"
 msgid "View all calendar entries, ignoring date/time options"
 msgstr "  مشاهده همه مدخلهای تقویم، چشم‌پوشی از گزینه‌های تاریخ/زمان"
 
-#: main.cpp:86
+#: main.cpp:87
 #, fuzzy, kde-format
 #| msgid "  View next activity in calendar"
 msgid "View next activity in calendar"
 msgstr "مشاهده فعالیت بعدی در تقویم"
 
-#: main.cpp:88
+#: main.cpp:89
 #, fuzzy, kde-format
 #| msgid "  From start date show next # days' activities"
 msgid "From start date show next # days' activities"
 msgstr "  از تاریخ آغاز فعالیتهای روزهای # بعد را نشان بده"
 
-#: main.cpp:89
+#: main.cpp:90
 #, fuzzy, kde-format
 #| msgid "  Incidence Unique-string identifier"
 msgid "Incidence Unique-string identifier"
 msgstr "  شناسه تک رشته‌ای تصادفی"
 
-#: main.cpp:90
+#: main.cpp:91
 #, fuzzy, kde-format
 #| msgid "  Start from this day [YYYY-MM-DD]"
 msgid "Start from this day [YYYY-MM-DD]"
 msgstr "  آغاز از این روز ]روز-ماه-سال["
 
-#: main.cpp:91
+#: main.cpp:92
 #, fuzzy, kde-format
 #| msgid "  Start from this time [HH:MM:SS]"
 msgid "Start from this time [HH:MM:SS]"
 msgstr "  آغاز از این زمان ]ثانیه:دقیقه:ساعت["
 
-#: main.cpp:92
+#: main.cpp:93
 #, fuzzy, kde-format
 #| msgid "  End at this day [YYYY-MM-DD]"
 msgid "End at this day [YYYY-MM-DD]"
 msgstr "  پایان در این روز ]روز-ماه-سال["
 
-#: main.cpp:93
+#: main.cpp:94
 #, fuzzy, kde-format
 #| msgid "  End at this time [HH:MM:SS]"
 msgid "End at this time [HH:MM:SS]"
 msgstr "  پایان در این زمان ]ثانیه:دقیقه:ساعت["
 
-#: main.cpp:95
+#: main.cpp:96
 #, fuzzy, kde-format
 #| msgid " Start from this time [secs since epoch]"
 msgid "Start from this time [secs since epoch]"
 msgstr " آغاز از این زمان ]عصر دوره ثانیه‌ها["
 
-#: main.cpp:97
+#: main.cpp:98
 #, fuzzy, kde-format
 #| msgid "  End at this time [secs since epoch]"
 msgid "End at this time [secs since epoch]"
 msgstr " پایان در این زمان ]عصر دوره ثانیه‌ها["
 
-#: main.cpp:99
+#: main.cpp:100
 #, fuzzy, kde-format
 #| msgid "  Add summary to incidence (for add/change modes)"
 msgid "Add summary to incidence (for add/change modes)"
 msgstr "  افزودن خلاصه به رخداد )برای افزودن/تغییر حالتها("
 
-#: main.cpp:101
+#: main.cpp:102
 #, kde-format
 msgid "Add description to incidence (for add/change modes)"
 msgstr "افزودن توصیف به رخداد )برای افزودن/تغییر حالتها("
 
-#: main.cpp:104
+#: main.cpp:105
 #, fuzzy, kde-format
 #| msgid "  Add location to incidence (for add/change modes)"
 msgid "Add location to incidence (for add/change modes)"
 msgstr "  افزودن محل به رخداد )برای افزودن/تغییر حالتها("
 
-#: main.cpp:107
+#: main.cpp:108
 #, kde-format
 msgid "Calendar to use when creating a new incidence"
 msgstr ""
 
-#: main.cpp:110
+#: main.cpp:111
 #, kde-format
 msgid "Export file type (Default: text)"
 msgstr "نوع پرونده صادرات )پیش‌فرض: متن("
 
-#: main.cpp:112
+#: main.cpp:113
 #, kde-format
 msgid "Export to file (Default: stdout)"
 msgstr "صادرات به پرونده )پیش‌فرض: stdout("
 
-#: main.cpp:113
+#: main.cpp:114
 #, fuzzy, kde-format
 #| msgid "  Print list of export types supported and exit"
 msgid "Print list of export types supported and exit"
 msgstr "  چاپ فهرست انواع صادرات که پشتیبانی و خارج شده است"
 
-#: main.cpp:162
+#: main.cpp:163
 #, kde-format
 msgid "%1 supports these export formats:"
 msgstr "%1 این قالبهای صادرات را پشتیبانی می‌کند:"
 
-#: main.cpp:163
+#: main.cpp:164
 #, kde-format
 msgctxt "the default export format"
 msgid "  %1 [Default]"
 msgstr "  %1 [پیش‌فرض]"
 
-#: main.cpp:164
+#: main.cpp:165
 #, kde-format
 msgctxt "short text export"
 msgid "  %1 (like %2, but more compact)"
 msgstr "  %1 (مثل %2، اما فشرده‌تر)"
 
-#: main.cpp:165
+#: main.cpp:166
 #, fuzzy, kde-format
 #| msgid "  %1 (Comma-Separated Values)"
 msgctxt "comma-separated values export"
 msgid "  %1 (Comma-Separated Values)"
 msgstr "  %1 )مقادیری که با کاما از هم جدا شده‌اند("
 
-#: main.cpp:178
+#: main.cpp:179
 #, kde-format
 msgid "Sorry, To-dos are not working yet."
 msgstr "متأسفم، کارهای انجامی هنوز کار نمی‌کنند."
 
-#: main.cpp:183
+#: main.cpp:184
 #, kde-format
 msgid "Sorry, Journals are not working yet."
 msgstr "متأسفم، نشریه‌ها هنوز کار نمی‌کنند."
 
-#: main.cpp:205
+#: main.cpp:206
 #, kde-format
 msgid "Invalid Export Type Specified: %1"
 msgstr "نوع صادرات نامعتبر مشخص شد: %1"
 
-#: main.cpp:315
+#: main.cpp:316
 #, kde-format
 msgid "Invalid Start Date Specified: %1"
 msgstr "تاریخ آغاز نامعتبر مشخص شد: %1"
 
-#: main.cpp:332
+#: main.cpp:333
 #, kde-format
 msgid "Invalid Start Time Specified: %1"
 msgstr "زمان آغاز نامعتبر مشخص شد: %1"
 
-#: main.cpp:347
+#: main.cpp:348
 #, kde-format
 msgid "Invalid End Date Specified: %1"
 msgstr "تاریخ پایان نامعتبر مشخص شد: %1"
 
-#: main.cpp:360
+#: main.cpp:361
 #, kde-format
 msgid "Invalid Date Count Specified: %1"
 msgstr "حساب تاریخ نامعتبر مشخص شد: %1"
 
-#: main.cpp:380
+#: main.cpp:381
 #, kde-format
 msgid "Invalid End Time Specified: %1"
 msgstr "زمان پایان نامعتبر مشخص شد: %1"
 
-#: main.cpp:522
+#: main.cpp:523
 #, kde-format
 msgid ""
 "Only 1 operation mode (view, add, change, delete, create) permitted at any "
 "one time"
 msgstr "فقط یک حالت عملیات )نما، افزایش، تغییر، حذف، ایجاد( مجاز در هر زمان"
 
-#: main.cpp:533
+#: main.cpp:534
 #, kde-format
 msgid "Ending Date/Time occurs before the Starting Date/Time"
 msgstr "پایان تاریخ/زمان پیش از آغاز تاریخ/زمان رخ می‌دهد"
 
-#: main.cpp:552
+#: main.cpp:553
 #, kde-format
 msgid "Calendar %1 successfully imported"
 msgstr "تقویم %1 با موفقیت وارد شد"
 
-#: main.cpp:555
+#: main.cpp:556
 #, kde-format
 msgid "Unable to import calendar: %1"
 msgstr "قادر به واردات تقویم نیست: %1"
 
-#: main.cpp:564
+#: main.cpp:565
 #, kde-format
 msgid "Attempting to insert an event that already exists"
 msgstr "تلاش برای درج رویدادی که در حال حاضر وجود دارد"
 
-#: main.cpp:572 main.cpp:588
+#: main.cpp:573 main.cpp:589
 #, kde-format
 msgid "Missing event UID: use --uid command line option"
 msgstr ""
 "گم شدن شناسه کاربر رویداد: از --گزینه خط فرمان شناسه کاربر استفاده کنید"
 
-#: main.cpp:580
+#: main.cpp:581
 #, kde-format
 msgid "No such event UID: change event failed"
 msgstr "چنین شناسه کاربر رویدادی نیست: خرابی در تغییر رویداد"
 
-#: main.cpp:596
+#: main.cpp:597
 #, kde-format
 msgid "No such event UID: delete event failed"
 msgstr "چنین شناسه کاربر رویدادی وجود ندارد: خرابی در حذف رویداد"
 
-#: main.cpp:603
+#: main.cpp:604
 #, kde-format
 msgid "Cannot open specified export file: %1"
 msgstr "پرونده صادرات مشخص‌شده را نمی‌توان باز کرد: %1"
 
-#: main.cpp:610
+#: main.cpp:611
 #, kde-format
 msgid "Cannot create Akonadi resource from file: %1"
 msgstr ""
 
-#: main.cpp:613
+#: main.cpp:614
 #, kde-format
 msgid "Calendar %1 successfully created"
 msgstr "تقویم %1 با موفقیت ایجاد شد"
