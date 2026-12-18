@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the akonadi-calendar-tools package.
 #
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-calendar-tools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-27 00:44+0000\n"
-"PO-Revision-Date: 2026-08-07 13:35+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -34,7 +35,7 @@ msgid "Backup was successful. %1 incidence was saved."
 msgid_plural "Backup was successful. %1 incidences were saved."
 msgstr[0] "Dublējumkopija ir izveidota. %1 ieraksts ir saglabāts."
 msgstr[1] "Dublējumkopija ir izveidota. %1 ieraksti ir saglabāti."
-msgstr[2] "Dublējumkopija ir izveidota. %1 ierakstu ir saglabāti."
+msgstr[2] "Dublējumkopija ir izveidota. %1 ierakstu ir saglabāts."
 
 #: backuper.cpp:56
 #, kde-format
@@ -72,7 +73,8 @@ msgid ""
 "Bailing out. Fix your akonadi setup first. These kind of errors should not "
 "happen."
 msgstr ""
-"Iziet. Sakārtojiet „akonadi“ iestatījumus. Šādām kļūdām nevajadzētu notikt."
+"Darbība tiek pārtraukta. Vispirms sakārtojiet „akonadi“ iestatījumus. Šādām "
+"kļūdām nevajadzētu notikt."
 
 #: calendarjanitor.cpp:85
 #, kde-format
@@ -82,7 +84,7 @@ msgstr "Kļūda, iegūstot kolekcijas"
 #: calendarjanitor.cpp:99
 #, kde-format
 msgid "There are no collections to process."
-msgstr "Nav apstrādājumu kolekciju."
+msgstr "Nav apstrādājamu kolekciju."
 
 #: calendarjanitor.cpp:126
 #, kde-format
@@ -107,7 +109,7 @@ msgstr "Dzēsts vienums: %1"
 #: calendarjanitor.cpp:177
 #, kde-format
 msgid "Collection is read only, disabling fix mode."
-msgstr "Kolekcija ir tikai lasāma, izslēdziet fiksēšanas režīmu."
+msgstr "Kolekcija ir tikai lasāma, labošanas režīms tiek izslēgts."
 
 #: calendarjanitor.cpp:179
 #, kde-format
@@ -142,7 +144,7 @@ msgstr "Pārbauda atkārtojošos uzdevumus ar nederīgu DTSTART..."
 #: calendarjanitor.cpp:361
 #, kde-format
 msgid "Checking for journals with invalid DTSTART..."
-msgstr "Pārbauda žurnālus ar nederīgu DTSTART..."
+msgstr "Pārbauda dienasgrāmatas ar nederīgu DTSTART..."
 
 #: calendarjanitor.cpp:382
 #, kde-format
@@ -152,22 +154,22 @@ msgstr "Pārbauda bāreņus..."
 #: calendarjanitor.cpp:388
 #, kde-format
 msgid "The following incidences are children of nonexistent parents"
-msgstr "Sekojošie ieraksti ir bērnobjekti bez vecākobjektiem"
+msgstr "Šie ieraksti ir neesošu vecākobjektu bērnobjekti"
 
 #: calendarjanitor.cpp:397
 #, kde-format
 msgid "In fix mode these children will be unparented."
-msgstr "Labošanas režīmā šiem bērnobjektiem tiks pievienoti vecākobjekti."
+msgstr "Labošanas režīmā šie bērnobjekti tiks atsaistīti no vecākobjektiem."
 
 #: calendarjanitor.cpp:397
 #, kde-format
 msgid "Children were successfully unparented."
-msgstr "Bērnobjektam ir veicīgi pievienots vecākobjekts"
+msgstr "Bērnobjekti ir veiksmīgi atsaistīti no vecākobjektiem."
 
 #: calendarjanitor.cpp:402
 #, kde-format
 msgid "Checking for duplicate UIDs..."
-msgstr "Pārbauda dublējošus UID..."
+msgstr "Pārbauda UID dublikātus..."
 
 #: calendarjanitor.cpp:459
 #, kde-format
@@ -187,7 +189,7 @@ msgstr "Uzdevumi"
 #: calendarjanitor.cpp:499
 #, kde-format
 msgid "Journals"
-msgstr "Žurnāli"
+msgstr "Dienasgrāmatas"
 
 #: calendarjanitor.cpp:500
 #, kde-format
@@ -197,7 +199,7 @@ msgstr "Pagājuši notikumi un darāmie (>365 dienas)"
 #: calendarjanitor.cpp:501
 #, kde-format
 msgid "Old incidences with alarms"
-msgstr "Veci ieraksti ar trauksmēm"
+msgstr "Veci ieraksti ar signāliem"
 
 #: calendarjanitor.cpp:502
 #, kde-format
@@ -207,7 +209,7 @@ msgstr "Iegulti pielikumi"
 #: calendarjanitor.cpp:503
 #, kde-format
 msgid "Items with empty remote id [!!]"
-msgstr "Vienumi ar tukšiem attālinātajiem ID [!!]"
+msgstr "Vienumi ar tukšiem attālajiem ID [!!]"
 
 #: calendarjanitor.cpp:506
 #, kde-format
@@ -223,7 +225,7 @@ msgstr "Kopējais iegulto pielikumu izmērs (KB)"
 #, kde-format
 msgid ""
 "Checking for RECURRING-ID incidences with nonexistent master incidence..."
-msgstr "Pārbauda RECURRING-ID ierakstus ar neeksistējošu galveno notikumu..."
+msgstr "Pārbauda RECURRING-ID ierakstus ar neesošu galveno ierakstu..."
 
 #: calendarjanitor.cpp:561
 #, kde-format
@@ -238,7 +240,7 @@ msgstr "Atkārtošanās ir notīrīta."
 #: calendarjanitor.cpp:566
 #, kde-format
 msgid "Deleting alarms older than 365 days..."
-msgstr "Dzēš trauksmes, kas ir senākas par 365 dienām..."
+msgstr "Dzēš signālus, kas ir senāki par 365 dienām..."
 
 #: calendarjanitor.cpp:584 calendarjanitor.cpp:598
 #, kde-format
@@ -291,12 +293,12 @@ msgstr "Uzturētājs"
 #, kde-format
 msgid "A command line interface to report and fix errors in your calendar data"
 msgstr ""
-"Komandrindas saskarne, lai ziņotu par kļūdām kalendāra ziņās un tās labotu"
+"Komandrindas saskarne, lai ziņotu par kļūdām kalendāra datos un tās labotu"
 
 #: main.cpp:71
 #, kde-format
 msgid "Comma-separated list of collection ids to scan"
-msgstr "Ar komatu atdalīts skenējamo ID kolekciju saraksts"
+msgstr "Ar komatu atdalīts skenējamo kolekciju ID saraksts"
 
 #: main.cpp:72
 #, kde-format
@@ -311,7 +313,7 @@ msgstr "Izveidot kalendāra dublējumkopiju"
 #: main.cpp:74
 #, kde-format
 msgid "Delete alarms older than 365 days"
-msgstr "Dzēst trauksmes, kuras ir senākas par 365 dienām"
+msgstr "Dzēst signālus, kas ir senāki par 365 dienām"
 
 #: main.cpp:106
 #, kde-format
@@ -336,7 +338,7 @@ msgstr "Darbojas labošanas režīmā."
 #: main.cpp:131
 #, kde-format
 msgid "Please specify a output file."
-msgstr "Precizējiet izvades datni."
+msgstr "Norādiet izvades datni."
 
 #: main.cpp:136
 #, kde-format
