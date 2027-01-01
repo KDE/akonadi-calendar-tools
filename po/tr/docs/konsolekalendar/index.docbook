@@ -1,0 +1,1422 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+
+  <!ENTITY konsolekalendar "<application
+>KonsoleKalendar</application
+>">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+<!-- The language must NOT be changed here. -->
+
+<book id="konsolekalendar" lang="&language;">
+
+<bookinfo id="konsolekalendarinfo">
+
+<title
+>&konsolekalendar; El Kitabı</title>
+
+<authorgroup>
+<author
+><firstname
+>Tuukka</firstname
+> <surname
+>Pasanen</surname
+> <affiliation
+><address
+><email
+>illuusio@mailcity.com</email
+></address
+></affiliation>
+</author>
+
+<author
+><firstname
+>Allen</firstname
+> <surname
+>Winter</surname
+> <affiliation
+><address
+><email
+>winterz@kde.org</email
+></address
+></affiliation>
+</author>
+
+<othercredit role="reviewer"
+><firstname
+>Malcolm</firstname
+> <surname
+>Hunter</surname
+> <affiliation
+><address
+><email
+>malcolm.hunter@gmx.co.uk</email
+></address
+></affiliation>
+<contrib
+>Gözden Geçiren</contrib>
+</othercredit>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2002</year
+><year
+>2004</year
+><holder
+>Tuukka Pasanen</holder>
+</copyright>
+
+<copyright>
+<year
+>2003</year
+><year
+>2007</year
+><holder
+>Allen Winter</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<!-- Don't change format of date and version of the documentation -->
+
+<date
+>2016‒11‒23</date>
+<releaseinfo
+>5.1.3 (Uygulamalar 16.12)</releaseinfo>
+
+<abstract>
+<para
+>&konsolekalendar;, &kde; takvimleri için bir komut satırı arayüzüdür.</para>
+</abstract>
+
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>&package;</keyword>
+<keyword
+>&kappname;</keyword>
+<keyword
+>KOrganizer</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+
+<para
+>&konsolekalendar;, takvimler için bir komut satırı arayüzüdür. Takvim etkinliklerini komut satırından veya bir betik dilinden görüntülemenizi, eklemenizi, kaldırmanızı veya değiştirmenizi sağlar. Ek olarak &konsolekalendar; yeni bir takvim oluşturabilir, bir takvimi çeşitli başka biçimlerde dışa aktarabilir ve başka bir takvimi içe aktarabilir.</para>
+
+<para
+>&konsolekalendar;, temel kipinde varsayılan takviminizdeki geçerli günün etkinliklerinin listesini görüntüler (7.00–17.00 arası).</para>
+
+<para
+>&konsolekalendar; uygulamasının ana özellikleri: <itemizedlist>
+<listitem
+><para
+>Takvim girdilerini bir başlangıç tarih/saatinden bir bitiş tarih/saatine kadar görüntüleme</para
+></listitem>
+<listitem
+><para
+>Takvim girdilerini ekleme</para
+></listitem>
+<listitem
+><para
+>Takvim girdilerini kaldırma (silme)</para
+></listitem>
+<listitem
+><para
+>Takvim girdilerini değiştirme</para
+></listitem>
+<listitem
+><para
+>Yeni bir takvim oluşturma</para
+></listitem>
+<listitem
+><para
+>Takvim girdilerini başka dosya biçimlerinde dışa aktarma</para
+></listitem>
+<listitem
+><para
+>Var olan bir takvimi içe aktarma</para
+></listitem>
+</itemizedlist
+></para>
+
+<para
+>&konsolekalendar;, bir &kde; takvimi (yani &korganizer;) için başka bir grafik kullanıcı arayüzü <emphasis
+>değildir</emphasis
+>. &konsolekalendar;, yalnızca bir grafik kullanıcı arayüzünün kullanışlı veya olanaklı olmadığı kullanımlar için tasarlanmıştır.</para>
+
+<para
+>&konsolekalendar;, kullanıcının takviminde sorgu yapmak için tam özellikli bir dil <emphasis
+>sağlamaz</emphasis
+>; yazarların böyle bir yetenek yazma amacı da yoktur. Ardışık bir tarih/zaman damgası aralığındaki takvim etkinliklerine erişmek için basit komut satırı seçenekleri sağlanır. </para>
+
+</chapter>
+
+<chapter id="features">
+<title
+>Özellikler</title>
+<para
+>Bu bölümde &konsolekalendar; uygulamasının ana özelliklerini ve komut satırı parametreleriyle nasıl denetleneceğini öğreneceksiniz (&konsolekalendar; uygulamasının bir grafik kullanıcı arayüzü olmadığını, yalnızca bir komut satırı programı olduğunu unutmayın).</para>
+
+<para
+>Takvim etkinliklerini eklemeyi, silmeyi ve değiştirmeyi, etkinlikleri başka dosya biçimlerinde dışa aktarmayı öğreneceksiniz. Takvimlerin oluşturulması ve içe aktarılması da bu bölümde ele alınacaktır. </para>
+
+<sect1 id="viewing">
+<title
+>Etkinlikleri Görüntüleme</title>
+
+<para
+>&konsolekalendar;, varsayılan kipinde veya <parameter
+>--view</parameter
+> seçeneği kullanıldığında belirtilen tarih/saat aralığındaki tüm etkinlikleri listeler.</para>
+
+<para>
+<informalexample
+><para
+>Bugünün tüm etkinliklerini (7.00–17.00 arası) görüntülemek için yalnızca şunu çalıştırın:</para>
+
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command>
+</userinput
+>
+</screen>
+</para>
+</informalexample>
+</para>
+
+<para>
+<informalexample
+><para
+>Sonraki örnekte 18–22 Ağustos haftasının tüm etkinliklerini görüntülüyoruz:</para>
+
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--view</option
+> <option
+>--date <replaceable
+>2016-08-18</replaceable
+> </option
+> <option
+>--end-date <replaceable
+>2016-08-22</replaceable
+></option>
+</userinput
+>
+</screen>
+</para>
+</informalexample>
+</para>
+
+<para>
+<informalexample
+><para
+>Takvimde şu andan başlayarak sonraki etkinlikleri göster:</para>
+
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--next</option>
+</userinput
+>
+</screen>
+</para>
+</informalexample>
+</para>
+
+<para>
+<informalexample
+><para
+>Sonraki 5 günün tüm etkinliklerini görüntülemek için şunu çalıştırın:</para>
+
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--show-next</option
+> <replaceable
+>5</replaceable>
+
+</userinput
+>
+</screen>
+</para>
+</informalexample>
+</para>
+
+</sect1>
+
+<sect1 id="inserting">
+<title
+>Etkinlik Ekleme</title>
+
+<para
+>&konsolekalendar;, <parameter
+>--add</parameter
+> komut satırı argümanını kullanarak bir takvime veya takvim kaynağına etkinlik ekleyebilir. Başarıyla eklenen etkinlikler, &kde; takvim uygulamaları (&korganizer; gibi) tarafından hemen gösterilir.</para>
+
+<para
+>Tüm takvimlerin ve kimliklerinin listesini şununla alırsınız: </para>
+
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--list-calendars</option
+></userinput
+></screen>
+
+<para>
+<informalexample
+><para
+>Aşağıdaki örnekte, 2016‒12‒01 (1 Aralık 2016) tarihinde saat 10.00’da başlayıp 12.00’de biten, özeti “Doktor Ziyareti” olan bir etkinlik, kullanıcının kimliği 8 olan takvim kaynağına eklenir:</para>
+
+
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--add</option
+> <option
+>--calendar 8</option
+> <option
+>--date <replaceable
+>2016-12-03</replaceable
+></option
+> <option
+>--time <replaceable
+>10:00</replaceable
+></option
+> \
+<option
+>--end-time <replaceable
+>12:00</replaceable
+></option
+> <option
+>--summary <replaceable
+>"Doctor Visit"</replaceable
+></option
+></userinput
+></screen>
+</para>
+</informalexample>
+</para>
+
+<para>
+<informalexample
+><para
+>Bu örnekte, kullanıcının kimliği 8 olan takvim kaynağına bir doğum günü etkinliği eklenir:</para>
+
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--add</option
+> <option
+>--calendar 8</option
+> <option
+>--date <replaceable
+>2016-12-06</replaceable
+></option
+> <option
+>--summary <replaceable
+>"My Birthday"</replaceable
+></option
+> \
+<option
+>--description <replaceable
+>"Party Time"</replaceable
+></option
+></userinput
+></screen>
+</para>
+</informalexample>
+</para>
+
+<para>
+<informalexample
+><para
+>Burada, kimliği 8 olan bir takvime bir haftalık bir tatil eklenir:</para>
+
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--add</option
+> <option
+>--calendar <replaceable
+>12</replaceable
+></option
+> <option
+>--date <replaceable
+>2017-08-01</replaceable
+></option
+> \
+<option
+>--end-date <replaceable
+>2017-08-07</replaceable
+></option
+> <option
+>--summary <replaceable
+>"Vacation"</replaceable
+></option
+> <option
+>--description <replaceable
+>"Nobody will ever find me!"</replaceable
+></option
+></userinput
+></screen>
+</para>
+</informalexample>
+</para>
+
+</sect1>
+
+<sect1 id="deleting">
+<title
+>Girdileri Kaldırma</title>
+
+<para
+>&konsolekalendar;, <parameter
+>--delete</parameter
+> komut satırı argümanını kullanarak bir takvim dosyasındaki veya kaynağındaki girdilerin kaldırılmasını destekler. Kaldırılacak takvim girdileri, <parameter
+>--uid</parameter
+> seçeneği kullanılarak benzersiz dizge tanımlayıcılarıyla (<acronym
+>UID</acronym
+>) kesin olarak belirtilir. <acronym
+>UIDs</acronym
+>’ler, önce <parameter
+>--view</parameter
+>, <parameter
+>--next</parameter
+> veya <parameter
+>--show-next</parameter
+> seçenekleri kullanılarak etkinlik görüntülenip bulunur.</para>
+
+<para
+>Başarıyla silinen etkinlikler, &kde; takvim uygulamalarından (örneğin &korganizer;) hemen kaldırılır.</para>
+
+<warning
+><para
+>Takvimden bir şey sildiğinizde bunu geri <emphasis
+>alamazsınız</emphasis
+>! Başka bir deyişle, bir girdiyi sildiğinizde silme işlemini tersine çeviremezsiniz. Temelli gitmiştir.</para
+></warning>
+
+<para>
+<informalexample
+><para
+>Burada <acronym
+>UID</acronym
+>’si <replaceable
+>&konsolekalendar;-1887551750.196</replaceable
+> olan bir takvim girdisini siliyoruz:</para>
+
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--delete</option
+> <option
+>--uid <replaceable
+>&konsolekalendar;-1887551750.196</replaceable
+></option
+></userinput
+></screen>
+</para>
+</informalexample>
+</para>
+
+</sect1>
+
+<sect1 id="changing">
+<title
+>Girdileri Değiştirme</title>
+
+<para
+>&konsolekalendar;, <parameter
+>--change</parameter
+> komut satırı argümanını kullanarak bir takvim dosyasındaki veya kaynağındaki var olan girdilerin değiştirilmesini destekler. Değiştirilecek takvim girdileri, <parameter
+>--uid</parameter
+> seçeneği kullanılarak benzersiz dizge tanımlayıcılarıyla (<acronym
+>UID</acronym
+>) kesin olarak belirtilir. <acronym
+>UIDs</acronym
+>’ler, önce <parameter
+>--view</parameter
+>, <parameter
+>--next</parameter
+> veya <parameter
+>--show-next</parameter
+> seçenekleri kullanılarak etkinlik görüntülenip bulunur.</para>
+
+<para
+>Değiştirme, ekleme ile aynı biçimde çalışır: Bir etkinliğin başlangıç tarih ve saatini, bitiş tarih ve saatini, özetini, yerini ve açıklamasını değiştirebilirsiniz. Başarıyla değiştirilen etkinlikler, &kde; takvim uygulamalarında (&korganizer;) hemen değişmiş olarak gösterilir.</para>
+
+<para
+><emphasis
+>Örnek:</emphasis
+> Burada <acronym
+>UID</acronym
+>’si <replaceable
+>&konsolekalendar;-1887551750.196</replaceable
+> olan bir takvim girdisinin özetini ve açıklamasını değiştiriyoruz:</para>
+
+<para>
+<informalexample>
+<para
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--change</option
+> <option
+>--uid <replaceable
+>&konsolekalendar;-1887551750.196</replaceable
+></option
+> <option
+>--summary <replaceable
+>"Get my head examined"</replaceable
+></option
+> <option
+>--description <replaceable
+>"don't go to that doctor anymore!"</replaceable
+></option
+> </userinput
+> </para>
+</informalexample>
+</para>
+
+</sect1>
+
+<sect1 id="creating">
+<title
+>Yeni Bir Takvim Dosyası Oluşturma</title>
+
+<para
+>&konsolekalendar;, var olan dosyalardan yeni takvimler oluşturmak için kullanılabilir. Takvimi, argüman olarak dosya adını vererek <option
+>--create</option
+> seçeneğiyle oluşturabilirsiniz. Dosya, geçerli bir <acronym
+>iCal</acronym
+> veya <acronym
+>vCal</acronym
+> dosyası olmalıdır.</para>
+<para
+>Not: Kaynağın oluşturulup oluşturulamayacağını sınamak için <option
+>--dry-run</option
+> seçeneğini kullanamazsınız.</para>
+
+<para
+>Not: &konsolekalendar; uygulamasının çalışması için dosya gerekir; bu nedenle dosyayı asla elle silmeyin. </para>
+
+<para
+>Teknik not: &konsolekalendar;, bu komutla bu dosyayı gösteren yeni bir <acronym
+>Akonadi</acronym
+> kaynağı oluşturur. Aynı dosyayı gösteren birden çok kaynak oluşturmanızı önlemez. </para>
+
+<para>
+<informalexample
+><para
+><filename
+><replaceable
+>vacation.ics</replaceable
+></filename
+> adlı var olan bir dosyadan yeni bir takvim oluşturun:</para>
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--create</option
+> <option
+><replaceable
+>vacation.ics</replaceable
+></option
+></userinput
+></screen>
+</para>
+</informalexample>
+</para>
+
+<para
+>Kaynak, <option
+>--list-calendars</option
+> kullanıldığında <quote
+>vacation</quote
+> adıyla görünür.</para>
+
+<para
+>&konsolekalendar; ile bir <acronym
+>Akonadi</acronym
+> kaynağını silmek olanaklı değildir; &korganizer; veya <application
+>akonadiconsole</application
+> kullanmanız gerekir. </para>
+
+</sect1>
+
+<sect1 id="exporting">
+<title
+>Diğer Biçimlerde Dışa Aktarma</title>
+
+<para
+>&konsolekalendar;, bir takvimi diğer tanınmış biçimlerde dışa aktarabilir. Dışa aktarma, görüntülemenin özel bir biçimidir. Varsayılan olarak etkinlikler <quote
+>&konsolekalendar; metin</quote
+> biçiminde görüntülenir. Görüntüleme biçimini değiştirmek için <parameter
+>--export-type</parameter
+> komut satırı argümanını kullanın.</para>
+
+<para
+>Desteklenen tüm dışa aktarma biçimlerinin listesini görmek için <parameter
+>--export-list</parameter
+> seçeneğini şöyle kullanın:</para>
+
+<para>
+<informalexample>
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--export-list</option
+></userinput
+></screen>
+</para>
+</informalexample>
+</para>
+
+</sect1>
+
+<sect1 id="formats">
+<title
+>Dışa Aktarma Biçimleri</title>
+
+<para
+>Desteklenen biçimlerin tümü olmasa da bazıları bu bölümde açıklanmıştır.</para>
+
+<sect2 id="native-format">
+<title
+>&konsolekalendar; Metin Biçimi</title>
+
+<para
+>&konsolekalendar; Metin Biçimi, &konsolekalendar; uygulamasının yerel biçimidir ve rahat okunacak ve ardıl betiklerce ayrıştırılacak biçimde tasarlanmıştır.</para>
+
+<para
+>&konsolekalendar; Metin Biçimi şöyledir: <informalexample
+> <screen
+>Tarih:\t&lt;Olay Tarihi&gt;(dddd yyyy-MM-dd)
+[\t&lt;Olay Başlangıç Saati&gt;(hh:mm) - &lt;Olay Bitiş Saati&gt;(hh:mm)]
+Özet:
+\t&lt;Olay Özeti | "(özet yok)"&gt;
+Yer:
+\t&lt;Olay Yeri | "(yer bilgisi yok)"&gt;
+Açıklama:
+\t&lt;Olay Açıklaması | "(açıklama yok)"&gt;
+UID:
+\t&lt;Olay UID&gt;
+--------------------------------------------------
+</screen>
+</informalexample>
+</para>
+
+<para
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--next</option
+> <option
+>--export-type</option
+> <option
+>Text</option
+></userinput
+> çıktısı: <informalexample
+> <screen
+>Tarih:  Salı 2016-11-29
+        08:00 - 09:00
+Özet:
+        Personel Toplantısı
+Yer:
+        Toplantı Odası
+Açıklama:
+        Projeyi konuşmak için tüm personelle buluş.
+UID:
+        &konsolekalendar;-1924621834.134
+--------------------------------------------------
+</screen>
+</informalexample>
+</para>
+
+</sect2>
+
+<sect2 id="short-format">
+<title
+>&konsolekalendar; Kısa Metin Biçimi</title>
+
+<para
+>Kısa Metin Biçimi, &konsolekalendar; uygulamasının yerel biçiminin daha derli toplu, daha az ayrıntılı bir türünü sağlar.</para>
+
+<para
+>&konsolekalendar; Kısa Metin Biçimi şöyledir: <informalexample
+> <screen
+>[--------------------------------------------------]
+{&lt;Olay Tarihi&gt;(dddd yyyy-MM-dd)]
+[&lt;Olay Başlangıç Saati&gt;(hh:mm) - &lt;Olay Bitiş Saati&gt;(hh:mm) | "\t"]
+\t&lt;Olay Özeti | \t&gt;[, &lt;Olay Yeri&gt;]
+\t\t&lt;Olay Açıklaması | "\t"&gt;
+</screen>
+</informalexample>
+</para>
+
+<para
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--next</option
+> <option
+>--export-type</option
+> <option
+>Short</option
+></userinput
+> çıktısı: <informalexample
+> <screen
+>--------------------------------------------------
+Salı 2016-11-29
+08:00 - 09:00   Personel Toplantısı, Toplantı Odası
+                Projeyi konuşmak için tüm personelle buluş.
+</screen>
+</informalexample>
+</para>
+
+</sect2>
+
+<sect2 id="csv-format">
+<title
+>Virgülle Ayrılmış Değerler (<acronym
+>CSV</acronym
+>) Biçimi</title>
+
+<para
+>Virgülle Ayrılmış Değerler Biçimi, etkinlik değerlerini &konsolekalendar; Metin biçimiyle aynı sırada görüntüler. Tek fark, tüm bilgilerin aynı satırda, her alan virgülle ayrılmış olarak bulunmasıdır. Oluşan dışa aktarılmış dosyalar; &calligrasheets;, <application
+>LibreOffice Calc</application
+> ve <application
+>&Microsoft; Excel</application
+> gibi hesap tablosu programlarına doğrudan aktarılabilir. Ayrıca <acronym
+>CSV</acronym
+> biçimini ardıl betiklerle ayrıştırmak kolaydır.</para>
+
+<para
+>Virgülle Ayrılmış Değerler (<acronym
+>CSV</acronym
+>) biçimi şöyledir: <informalexample
+> <screen
+>"Hafta Günü, Ay Gün, Yıl","SS:DD","Hafta Günü, Ay Gün, Yıl","SS:DD","Özet","Yer","Açıklama","UID"
+</screen>
+</informalexample>
+</para>
+
+<para
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--next</option
+> <option
+>--export-type</option
+> <option
+>CSV</option
+></userinput
+> çıktısı: <informalexample
+> <screen
+>"Salı, Kasım 29, 2016","08:00","Salı, Kasım 29, 2016","09:00","Personel Toplantısı","Toplantı Odası","Büyük toplantı odasında \
+tüm personelle buluş.","&konsolekalendar;-1924621834.134"
+</screen>
+</informalexample>
+</para>
+
+</sect2>
+
+</sect1>
+
+<sect1 id="importing">
+<title
+>Takvim İçe Aktarmak</title>
+
+<para
+>&konsolekalendar;, bir iCal veya vCal takvim dosyasını takvime içe aktarabilir. İçe aktarılan takvimdeki tüm etkinlikler, takvimin zaten parçası olan özdeş etkinlikler atlanarak eklenir.</para>
+
+<para>
+<informalexample
+><para
+><replaceable
+>vacation.ics</replaceable
+> takvim dosyasını kimliği <replaceable
+>8</replaceable
+> olan takvime içe aktarmak için şunu çalıştırın:</para>
+
+<para>
+<screen
+><prompt
+>%</prompt
+><userinput
+> <command
+>konsolekalendar</command
+> <option
+>--import <replaceable
+>vacation.ics</replaceable
+></option
+> <option
+>--calendar <replaceable
+>8</replaceable
+></option
+></userinput
+></screen>
+</para>
+</informalexample>
+</para>
+
+</sect1>
+
+</chapter>
+
+<chapter id="features-commandline-options">
+<title
+>Komut Satırı Argümanları</title>
+
+<para
+>&konsolekalendar;, şu seçenekleri destekler:</para>
+
+<informaltable>
+<tgroup cols="2">
+<thead>
+<row>
+  <entry
+>Seçenek</entry>
+  <entry
+>Açıklama</entry>
+</row>
+</thead>
+<tbody>
+<row>
+  <entry
+><emphasis
+>Genel seçenekler:</emphasis
+></entry>
+</row>
+<row>
+  <entry
+><option
+>--help, --help-all</option
+></entry>
+  <entry
+>Program seçenekleriyle ilgili yardımı gösterir.</entry>
+</row>
+<row>
+  <entry
+><option
+>--author</option
+></entry>
+  <entry
+>Program yazar bilgilerini gösterir.</entry>
+</row>
+<row>
+  <entry
+><option
+>-v, --version</option
+></entry>
+  <entry
+>Program sürüm bilgilerini gösterir.</entry>
+</row>
+<row>
+  <entry
+><option
+>--license</option
+></entry>
+  <entry
+>Program lisans bilgilerini gösterir.</entry>
+</row>
+<row>
+  <entry
+><emphasis
+>Seçenekler:</emphasis
+></entry>
+</row>
+<row>
+  <entry
+><option
+>--verbose</option
+></entry>
+  <entry
+>Yardımcı çalışma zamanı iletileri yazdır.</entry>
+</row>
+<row>
+  <entry
+><option
+>--dry-run</option
+></entry>
+  <entry
+>Ne yapılacağını yazdır, ancak yürütme. Hiçbir dosyayı değiştirme; var olan dosyalara ekleme, kaldırma, değiştirme yapma ve yeni dosya oluşturma.</entry>
+</row>
+<row>
+  <entry
+><option
+>--allow-gui</option
+></entry>
+  <entry
+>Etkileşimli bir kullanıcı arayüzü gerektirebilecek kaynaklara izin ver. Olağan çalışmada yalnızca asla kullanıcı arayüzü gerektirmeyecek kaynaklar (dosya tabanlı takvimler gibi) kullanılır.</entry>
+</row>
+<row>
+  <entry
+><emphasis
+>Olay türleri (bu seçenekler birleştirilebilir):</emphasis
+></entry>
+</row>
+<row>
+  <entry
+><option
+>--event</option
+></entry>
+  <entry
+>Yalnızca Etkinlikler için işlem yap (Varsayılan).</entry>
+</row>
+<row>
+  <entry
+><option
+>--todo</option
+></entry>
+  <entry
+>Yalnızca Yapılacaklar için işlem yap. (Gerçeklenmedi)</entry>
+</row>
+<row>
+  <entry
+><option
+>--journal</option
+></entry>
+  <entry
+>Yalnızca Günceler için işlem yap. (Gerçeklenmedi)</entry>
+</row>
+<row>
+  <entry
+><emphasis
+>Ana İşlem Kipleri:</emphasis
+></entry>
+</row>
+<row>
+  <entry
+><option
+>--view</option
+></entry>
+  <entry
+>Takvim etkinliklerini belirtilen dışa aktarma biçiminde yazdır.</entry>
+</row>
+<row>
+  <entry
+><option
+>--add</option
+></entry>
+  <entry
+>Takvime bir etkinlik ekle.</entry>
+</row>
+<row>
+  <entry
+><option
+>--change</option
+></entry>
+  <entry
+>Var olan bir takvim etkinliğini değiştir.</entry>
+</row>
+<row>
+  <entry
+><option
+>--delete</option
+></entry>
+  <entry
+>Var olan bir takvim etkinliğini kaldır.</entry>
+</row>
+<row>
+  <entry
+><option
+>--create</option
+> <replaceable
+>&nbsp;dosya-adı</replaceable
+> </entry>
+  <entry
+>Var olan dosyadan yeni bir takvim oluştur.</entry>
+</row>
+<row>
+  <entry
+><option
+>--import</option
+> <replaceable
+>&nbsp;içe-aktarma-dosyası</replaceable
+></entry>
+  <entry
+>Bu takvimi ana takvime içe aktar.</entry>
+</row>
+<row>
+  <entry
+><option
+>--list-calendars</option
+></entry>
+  <entry
+>Kullanılabilir takvimleri listele.</entry>
+</row>
+<row>
+  <entry
+><emphasis
+>İşlem değiştiricileri:</emphasis
+></entry>
+</row>
+<row>
+  <entry
+><option
+>--all</option
+></entry>
+  <entry
+>Tüm takvim girdilerini görüntüle.</entry>
+</row>
+<row>
+  <entry
+><option
+>--next</option
+></entry>
+  <entry
+>Takvimdeki sonraki etkinliği göster.</entry>
+</row>
+<row>
+  <entry
+><option
+>--show-next</option
+> <replaceable
+>&nbsp;gün</replaceable
+></entry>
+  <entry
+>Belirtilen tarihten başlayarak sonraki # günün etkinliklerini göster.</entry>
+</row>
+<row>
+  <entry
+><option
+>--uid</option
+> <replaceable
+>&nbsp;UID</replaceable
+></entry>
+  <entry
+>Bu benzersiz dizge tanımlayıcılı etkinliği görüntüle, sil veya değiştir.</entry>
+</row>
+<row>
+  <entry
+><option
+>--date</option
+> <replaceable
+>&nbsp;tarih</replaceable
+></entry>
+  <entry
+>Bu günde başla [YYYY‒AA‒GG]. Varsayılan tarih Bugün’dür</entry>
+</row>
+<row>
+  <entry
+><option
+>--time</option
+> <replaceable
+>&nbsp;saat</replaceable
+></entry>
+  <entry
+>Bu saatte başla [SS:DD]. Görüntüleme için varsayılan saat 07.00’dir. <para
+>Kayan (saatsiz) bir etkinlik eklemek veya değiştirmek için <option
+>--time float</option
+> veya <option
+>--end-time float</option
+> seçeneklerini kullanın.</para
+></entry>
+</row>
+<row>
+  <entry
+><option
+>--end-date</option
+> <replaceable
+>&nbsp;bitiş-tarihi</replaceable
+></entry>
+  <entry
+>Bu günde bitir [YYYY‒AA‒GG]. Varsayılan, <option
+>--date</option
+> ile ayarlanır.</entry>
+</row>
+<row>
+  <entry
+><option
+>--end-time</option
+> <replaceable
+>&nbsp;bitiş-saati</replaceable
+></entry>
+  <entry
+>Bu saatte bitir [SS:DD]. Görüntüleme için varsayılan bitiş saati 17.00’dir. <para
+>Kayan (saatsiz) bir etkinlik eklemek veya değiştirmek için <option
+>--time float</option
+> veya <option
+>--end-time float</option
+> seçeneklerini kullanın.</para
+></entry>
+</row>
+<row>
+  <entry
+><option
+>--epoch-start</option
+> <replaceable
+>&nbsp;çığır-saati</replaceable
+></entry>
+  <entry
+>Bu saatte başla [çığırdan itibaren geçen saniye].</entry>
+</row>
+<row>
+  <entry
+><option
+>--epoch-end</option
+> <replaceable
+>&nbsp;çığır-saati</replaceable
+></entry>
+  <entry
+>Bu saatte bitir [çığırdan itibaren geçen saniye].</entry>
+</row>
+<row>
+  <entry
+><option
+>--summary</option
+> <replaceable
+>&nbsp;özet</replaceable
+></entry>
+  <entry
+>Etkinliğe özet ekle (ekleme ve değiştirme ile çalışır).</entry>
+</row>
+<row>
+  <entry
+><option
+>--description</option
+> <replaceable
+>&nbsp;açıklama</replaceable
+></entry>
+  <entry
+>Etkinliğe açıklama ekle (ekleme ve değiştirme ile çalışır).</entry>
+</row>
+<row>
+  <entry
+><option
+>--location</option
+> <replaceable
+>&nbsp;yer</replaceable
+></entry>
+  <entry
+>Etkinliğe yer ekle (ekleme ve değiştirme ile çalışır).</entry>
+</row>
+<row>
+  <entry
+><option
+>--calendar</option
+> <replaceable
+>&nbsp;kimlik</replaceable
+></entry>
+  <entry
+>Kullanılacak bir takvim belirt. <para
+>Belirtilmezse varsayılan &korganizer; kaynağınız kullanılır.</para
+></entry>
+</row>
+<row>
+  <entry
+><emphasis
+>Dışa aktarma seçenekleri:</emphasis
+></entry>
+</row>
+<row>
+  <entry
+><option
+>--export-type</option
+> <replaceable
+>&nbsp;dışa-aktarma-türü</replaceable
+></entry>
+  <entry
+>Dışa aktarma dosya türü. Varsayılan dışa aktarma dosya türü Metin’dir</entry>
+</row>
+<row>
+  <entry
+><option
+>--export-file</option
+> <replaceable
+>&nbsp;dışa-aktarma-dosyası</replaceable
+></entry>
+  <entry
+>Dosyaya dışa aktar. Varsayılan olarak çıktı, standart çıktıya yazılır.</entry>
+</row>
+<row>
+  <entry
+><option
+>--export-list</option
+></entry>
+  <entry
+>Desteklenen dışa aktarma türlerini yazdır ve çık.</entry>
+</row>
+</tbody>
+</tgroup>
+</informaltable>
+
+</chapter>
+
+<chapter id="faq">
+<title
+>Sorular ve Yanıtlar</title>
+
+<qandaset id="faqlist">
+<qandaentry>
+<question>
+<para
+>&konsolekalendar; hangi yapılandırma dosyalarını kullanır?</para>
+</question>
+<answer>
+<para
+>Hiçbirini.</para>
+</answer>
+</qandaentry>
+
+
+<qandaentry>
+<question>
+<para
+>&konsolekalendar; uygulamasının uygulama adları nelerdir?</para>
+</question>
+<answer>
+<para
+>&konsolekalendar; uygulamasının uygulama adı <application
+>konsolekalendar</application
+>’dır.</para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>Tarih belirtme biçimi nedir?</para>
+</question>
+<answer>
+<para
+>&konsolekalendar;, komut satırında belirtilen tarihleri ISO 8601 standartlarına göre, yani YYYY-MM-DD biçiminde belirtilmedikçe geri çevirir. Burada YYYY dört basamaklı yılı (2003 gibi), MM iki basamaklı ayı (01, 02, ..., 12) ve DD iki basamaklı günü (01, 02, ..., 31) temsil eder.</para>
+<para
+>&konsolekalendar;, tarihleri her zaman ISO 8601 biçimine göre dışa aktarır.</para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>Saat belirtme biçimi nedir?</para>
+</question>
+<answer>
+<para
+>&konsolekalendar;, komut satırında belirtilen saatleri ISO 8601 standartlarına göre, yani HH:MM:SS biçiminde belirtilmedikçe geri çevirir. Burada HH iki basamaklı saati (01, 02, ..., 24), MM iki basamaklı dakikayı (01, 02, ..., 60) ve SS iki basamaklı saniyeyi (01, 02, ..., 60) temsil eder.</para>
+<para
+>&konsolekalendar;, saatleri her zaman ISO 8601 biçimine göre dışa aktarır.</para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>&konsolekalendar;, takvimde zaten var olan biriyle özdeş yeni bir etkinlik ekler mi?</para>
+</question>
+<answer>
+<para
+>Hayır. Sonraki soruya bakın.</para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>&konsolekalendar;, bir etkinliğin takvimde zaten var olan biriyle özdeş olup olmadığını nasıl belirler?</para>
+</question>
+<answer>
+<para
+>&konsolekalendar;, belirtilen başlangıç tarih ve saatini, bitiş tarih ve saatini ve özeti takvimdeki tüm etkinliklerle karşılaştırır. Üç değerin tümü var olan bir etkinlikle eşleşirse etkinlik eşleşmesi belirlenir. </para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>Kayan olmayan bir etkinlik kayan bir etkinliğe dönüştürülebilir mi?</para>
+</question>
+<answer>
+<para
+>Evet. <option
+>--time float</option
+> seçeneğini <option
+>--change</option
+> ile birlikte kullanın. </para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>Etkinlik <acronym
+>UIDs</acronym
+>’leri neden çoğu dışa aktarma biçiminde yazdırılır?</para>
+</question>
+<answer>
+<para
+>Çünkü etkinlikleri silmek veya değiştirmek için <acronym
+>UIDs</acronym
+>’leri belirtmeniz gerekir. Etkinlik <acronym
+>UIDs</acronym
+>’lerini görmek istemiyorsanız <emphasis
+>kısa</emphasis
+> dışa aktarma türünü (<option
+>--export-type short</option
+>) kullanın. </para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>Sorumun bu <acronym
+>FAQ</acronym
+> bölümüne eklenmesini nasıl sağlarım?</para>
+</question>
+<answer>
+<para
+>Sorularınızı <email
+>winter@kde.org</email
+> adresine gönderin.</para>
+</answer>
+</qandaentry>
+
+</qandaset>
+</chapter>
+
+
+<chapter id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&konsolekalendar; Program telif hakkı 2002–2007:</para>
+
+<itemizedlist>
+<listitem
+><para
+>Tuukka Pasanen <email
+>illuusio@mailcity.com</email
+></para
+></listitem>
+<listitem
+><para
+>Allen Winter <email
+>winter@kde.org</email
+></para
+></listitem>
+</itemizedlist>
+
+<para
+>Belgelendirme telif hakkı 2003:</para>
+<itemizedlist>
+<listitem
+><para
+>Allen Winter <email
+>winter@kde.org</email
+></para
+></listitem>
+<listitem
+><para
+>Tuukka Pasanen <email
+>illuusio@mailcity.com</email
+></para
+></listitem>
+</itemizedlist>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+<!--
+Local Variables:
+mode: sgml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+-->
